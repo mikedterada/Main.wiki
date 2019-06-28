@@ -29,11 +29,11 @@ Welcome! This is where I have my ramblings and store collected information.
 * https://github.com/mikedterada/Reading-list
 * https://github.com/mikedterada/WritingGoodCode
 * https://github.com/mikedterada/Latency
+* https://github.com/mikedterada/Misc
 
 ### I'm old
 
 * https://github.com/mikedterada/ThingsGone
-* https://github.com/mikedterada/Misc
 
 #### House stuff
 
