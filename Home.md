@@ -10,7 +10,7 @@ Welcome! This is where I have my ramblings and store collected information.
 
 #### Getting a job
 
-* https://github.com/mikedterada/InterviewPrep
+* [Interview Prep](https://github.com/mikedterada/Main/wiki/Interview-prep)
 
 #### Once you have a job
 
@@ -23,9 +23,9 @@ Welcome! This is where I have my ramblings and store collected information.
 
 ### I'm old
 
-* https://github.com/mikedterada/ThingsGone
+* [Things gone in life](https://github.com/mikedterada/Main/wiki/Things-gone)
 
 #### House stuff
 
-* https://github.com/mikedterada/BuyingAHouse
-* https://github.com/mikedterada/HouseStuff
+* [Buying a house](https://github.com/mikedterada/Main/wiki/Buying-a-house)
+* [House stuff](https://github.com/mikedterada/Main/wiki/House-stuff)
