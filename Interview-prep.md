@@ -14,7 +14,7 @@
 
 * https://news.ycombinator.com/item?id=19395578
 * https://avikdas.com/2019/04/15/a-graphical-introduction-to-dynamic-programming.html
-* https://www.youtube.com/watch?v=OQ5jsbhAv_M
+* [MIT explanation of DP](https://www.youtube.com/watch?v=OQ5jsbhAv_M)
 
 ## System design
 
