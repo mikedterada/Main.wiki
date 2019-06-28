@@ -1,13 +1,3 @@
-<nav class="navbar navbar-inverse" style="border:0; background-color: #D3D3D3;">
-  <div class="container-fluid">
-    <ul class="nav navbar-nav">
-      <a style="color:#FFFFFF !important;" href="www.google.com">This is where</a>
-      <a style="color:#000000 !important;" href="www.bing.com">I'm failing at making a header | </a>
-      <a style="color:#000000 !important;" href="www.bing.com">Why doesn't the background color change?</a>
-    </ul>
-  </div>
-</nav>
-
 Welcome! This is where I have my ramblings and store collected information.
 
 ### Career
