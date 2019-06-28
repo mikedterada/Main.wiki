@@ -20,6 +20,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Writing good code](https://github.com/mikedterada/Main/wiki/Writing-good-code)
 * [Latency](https://github.com/mikedterada/Main/wiki/Latency)
 * [Misc](https://github.com/mikedterada/Main/wiki/Misc)
+* [Code reviews](https://github.com/mikedterada/Main/wiki/Code-Reviews)
 
 ### I'm old
 
