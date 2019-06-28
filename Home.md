@@ -14,12 +14,12 @@ Welcome! This is where I have my ramblings and store collected information.
 
 #### Once you have a job
 
-* https://github.com/mikedterada/AverageDay (as a software engineer)
-* https://github.com/mikedterada/ContinuingEducation
-* https://github.com/mikedterada/Reading-list
-* https://github.com/mikedterada/WritingGoodCode
-* https://github.com/mikedterada/Latency
-* https://github.com/mikedterada/Misc
+* [Average day as a software engineer](https://github.com/mikedterada/Main/wiki/Average-day)
+* [Continuing education](https://github.com/mikedterada/Main/wiki/Continuing-education)
+* [Reading list](https://github.com/mikedterada/Main/wiki/Reading-list)
+* [Writing good code](https://github.com/mikedterada/Main/wiki/Writing-good-code)
+* [Latency](https://github.com/mikedterada/Main/wiki/Latency)
+* [Misc](https://github.com/mikedterada/Main/wiki/Misc)
 
 ### I'm old
 
