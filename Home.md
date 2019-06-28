@@ -4,9 +4,9 @@ Welcome! This is where I have my ramblings and store collected information.
 
 #### What do I want to be when I grow up?
 
-* https://github.com/mikedterada/BecomingASoftwareEngineer
-* https://github.com/mikedterada/BecomingASoftwareEngineerManager
-* https://github.com/mikedterada/AWS-SA-Associate
+* [Software Engineer](https://github.com/mikedterada/Main/wiki/Becoming-a-software-engineer)
+* [Software Engineer Manager](https://github.com/mikedterada/Main/wiki/Becoming-a-software-engineer-manager)
+* [Solution Architect](https://github.com/mikedterada/Main/wiki/Become-a-solutions-architect)
 
 #### Getting a job
 
