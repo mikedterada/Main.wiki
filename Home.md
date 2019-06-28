@@ -1,9 +1,40 @@
-<html>
 <nav class="navbar navbar-inverse" style="border:0; background-color: #D3D3D3;">
-  <div class="page-header-top" bgcolor="grey">
-     <a href="www.google.com">Test</a>
-     <a href="www.bing.com">Test2</a>
+  <div class="container-fluid">
+    <ul class="nav navbar-nav">
+      <a style="color:#FFFFFF !important;" href="www.google.com">Test</a>
+      <a style="color:#000000 !important;" href="www.bing.com">Test2</a>
+    </ul>
   </div>
 </nav>
-</html>
-Welcome to the Main wiki!
+
+Welcome! This is where I have my ramblings and store collected information.
+
+### Career
+
+#### What do I want to be when I grow up?
+
+* https://github.com/mikedterada/BecomingASoftwareEngineer
+* https://github.com/mikedterada/BecomingASoftwareEngineerManager
+* https://github.com/mikedterada/AWS-SA-Associate
+
+#### Getting a job
+
+* https://github.com/mikedterada/InterviewPrep
+
+#### Once you have a job
+
+* https://github.com/mikedterada/AverageDay (as a software engineer)
+* https://github.com/mikedterada/ContinuingEducation
+* https://github.com/mikedterada/Reading-list
+* https://github.com/mikedterada/WritingGoodCode
+* https://github.com/mikedterada/Latency
+
+### I'm old
+
+* https://github.com/mikedterada/ThingsGone
+* https://github.com/mikedterada/Misc
+
+#### House stuff
+
+* https://github.com/mikedterada/BuyingAHouse
+* https://github.com/mikedterada/HouseStuff
