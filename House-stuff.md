@@ -1,0 +1,16 @@
+# HouseStuff
+
+## Handyman
+
+* How to fix a sticking door https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be
+* Handyman links https://www.reddit.com/r/HomeImprovement/comments/bwc78u/amazing_handyman_youtube_resource/
+* https://www.reddit.com/r/HomeImprovement/comments/1xeyuf/home_improvement_faq_my_first_toolbox/
+* https://www.reddit.com/r/HomeImprovement/wiki/maintenance
+* https://blog.feedspot.com/diy_youtube_channels/
+
+## General
+
+* Where is the water cutoff? Where is the water main cutoff? Do you have a cutoff key?
+* Where is the gas cutoff? Do you have a gas key?
+* Do you have know where the electric box is and how to cut off power?
+* Poison control number - (800) 222-1222
