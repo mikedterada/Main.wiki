@@ -2,30 +2,30 @@
 
 ## Programming
 
-Code Complete 2
-Pragmatic programmer
-Clean code
-Heads up Design patterns
-Refactoring: Improving the design of existing code
-The effective engineer
-Design patterns
-Designing Data-Intensive Applications
-Seven Concurrency Models in Seven Weeks
-Seven Databases in Seven Weeks
-Seven Languages in Seven Weeks
-The Art of Memory Forensics
-Types and Programming Languages
-A Discipline of Programming
-Extreme Programming Explained
-The Mikado Method
-The Art of Computer Programming
-Structure and Interpretation of Computer Programs
-Introduction to Algorithms
-Clean Code
-Version Control with Git
-Head First Design Patterns
-Design Patterns: Elements of Reusable Code
-Test-Driven Development
+* Code Complete 2
+* Pragmatic programmer
+* Clean code
+* Heads up Design patterns
+* Refactoring: Improving the design of existing code
+* The effective engineer
+* Design patterns
+* Designing Data-Intensive Applications
+* Seven Concurrency Models in Seven Weeks
+* Seven Databases in Seven Weeks
+* Seven Languages in Seven Weeks
+* The Art of Memory Forensics
+* Types and Programming Languages
+* A Discipline of Programming
+* Extreme Programming Explained
+* The Mikado Method
+* The Art of Computer Programming
+* Structure and Interpretation of Computer Programs
+* Introduction to Algorithms
+* Clean Code
+* Version Control with Git
+* Head First Design Patterns
+* Design Patterns: Elements of Reusable Code
+* Test-Driven Development
 
 ## Soft Skills
 * How to win friends and influence people
