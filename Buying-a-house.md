@@ -14,8 +14,8 @@
 * Trains/schools/highways nearby?
 * Is this house on the main corridor for traffic?
 * Will kids walk past your house to get to/from school?
-* Are there sidewalks? Do you walk for exercise and are there places to walk nearby?
-* Is there transit (bus/light rail) nearby?
+* Are there sidewalks? Do you walk for exercise and are there places to walk nearby? Is it really steep and you aren't going to want to walk up/down the hill? Are there parks nearby?
+* Is there transit (bus/light rail) nearby for work?
 
 # The Actual House
 
@@ -123,6 +123,9 @@
 * Is there a sprinkler system? (do you want one?)
 * Is there a pool, or was there ever a pool?
 * Can you hear cars go by? Are cars speeding and they'll crash into your yard? (this is actually a thing)
+* Are there trains near you?
+* Are there power lines near you and does that bother you?
+* How is your cell phone reception?
 * Are the other yards sloped into your yard? (You'll have drainage issues)
 * Check the property lines, does everything look correct for fence locations?
 * Where is your mailbox?
