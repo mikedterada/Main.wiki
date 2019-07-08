@@ -81,6 +81,13 @@
 * Does the drier vent outside?
 * Is the vent rotting the siding?
 
+## Heating
+
+* Forced air/radiant, gas/electric/oil, furnace/heat pump/central AC
+  * In the PNW, forced air furnace running on gas is the very common because the systems are (relatively) cheap and reliable. You do lose headspace to ducts and you need to have a properly sized furnace for your home. Maintenance on this is really easy (just replace the filter every 3-6 months and have someone inspect the furnace every few years).
+  * Oil is not as common and often comes with cleanup concerns, RESEARCH THIS before buying.
+  * Ductless heating will allow you to do per-room heating, which can actually be reasonably efficient (unless you just turn it on in every room all the time). Each room will have it's own little unit which is ugly and you need to consider how it will look, but on the other hand, you regain a lot of space that is lost to ducts.
+
 ## Deck
 
 * Is there a gas outlet for your grill?
