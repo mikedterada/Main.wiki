@@ -20,6 +20,7 @@
 
 * https://github.com/shashank88/system_design/blob/master/README.md
 * https://github.com/donnemartin/system-design-primer
+* https://github.com/tuliren/grokking-system-design
 * https://blog.pramp.com/how-to-succeed-in-a-system-design-interview-27b35de0df26
 * https://hackernoon.com/anatomy-of-a-system-design-interview-4cb57d75a53f
 * https://github.com/checkcheckzz/system-design-interview
@@ -47,7 +48,6 @@
 * https://github.com/S-W-Williams/CS-Topic-Notes
 * https://github.com/jwasham/coding-interview-university/blob/master/README.md
 * https://github.com/yangshun/tech-interview-handbook/tree/master/design
-* https://github.com/tuliren/grokking-system-design
 
 ## Naman's question list
 
