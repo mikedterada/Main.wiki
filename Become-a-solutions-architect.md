@@ -32,3 +32,4 @@ https://aws.amazon.com/architecture/well-architected/ - Contains multiple white 
 * https://www.reddit.com/r/aws/comments/9q83bq/passed_aws_solutions_architect_associate_exam/
 * https://www.udemy.com/aws-certified-solutions-architect-associate-practice-tests-k/
 * https://www.whizlabs.com/aws-solutions-architect-associate/
+* https://github.com/SkullTech/aws-solutions-architect-associate-notes
