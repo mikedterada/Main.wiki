@@ -13,8 +13,8 @@ Stay away from pike/3rd area at night.
 
 ## Sushi
 
-* [Shiro's](https://shiros.com/) : Famous and super expensive
-* TBD There are a few others.
+* [Shiro's](https://shiros.com/) : Famous and super expensive. Probably shouldn't go here cause crowded.
+* [Sushi kashiba](https://sushikashiba.com/)
 
 ## Space Needle
 
