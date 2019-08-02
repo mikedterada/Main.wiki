@@ -3,8 +3,11 @@
 * [Fremont troll](https://en.wikipedia.org/wiki/Fremont_Troll) Why? I don't know, but some people do this.
 * [Pike Place](http://pikeplacemarket.org/) DO NOT DRIVE HERE AND DO NOT FOLLOW GOOGLE MAPS TO THIS WHILE DRIVING.
   * The chowder is popular but the line is super long. Get the same chowder at [Pacific Place](https://www.google.com/maps?sll=47.612877,-122.335268&q=600+Pine+Street+Seattle,+WA,+98101,+United+States&z=12)
+* [Space needle](https://www.spaceneedle.com/) Nothing says tourist more than visiting the space needle, but some people do this.
+* [Tell your kids about how things were a million years ago when you were young](https://livingcomputers.org/)
+* [Gum wall](https://en.wikipedia.org/wiki/Gum_Wall) : This is a thing in seattle but I don't really know why.
 
-Stay away from pike/3rd area at night.
+## Stay away from pike/3rd area at night.
 
 ## You're pretending to have culture
 
@@ -13,16 +16,9 @@ Stay away from pike/3rd area at night.
 
 ## Sushi
 
-* [Shiro's](https://shiros.com/) : Famous and super expensive. Probably shouldn't go here cause crowded.
 * [Sushi kashiba](https://sushikashiba.com/)
-
-## Space Needle
-
-* [Space needle](https://www.spaceneedle.com/) Nothing says tourist more than visiting the space needle, but some people do this.
-
-## Computer museum
-
-* [Tell your kids about how things were a million years ago when you were young](https://livingcomputers.org/)
+* [Taneda](https://tanedaseattle.com/)
+* [Shiro's](https://shiros.com/) : Famous and super expensive. Probably shouldn't go here cause crowded.
 
 # Museum of flight
 
