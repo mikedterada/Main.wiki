@@ -8,12 +8,14 @@
 * Lyft
 * Uber
 * Dropbox
-* Palantir
 * Apple
+
+# Less obvious
+
+* Palantir
 * Expedia
-* 
-
-Real estate
-
+* Pinterest
+* Convoy
 * Zillow
 * Redfin
+* Grab
