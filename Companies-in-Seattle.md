@@ -19,3 +19,8 @@
 * Zillow
 * Redfin
 * Grab
+* Adobe
+* Twitter
+* Snap
+
+TBD Dedupe subsidiaries?
