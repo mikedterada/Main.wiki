@@ -35,6 +35,8 @@
 ## Google
 
 * https://techdevguide.withgoogle.com/
+* https://leetcode.com/discuss/interview-experience/389969/google-l3-seattle-sep-2019-no-offer
+* https://leetcode.com/explore/interview/card/google/ (premium)
 
 ## Practice
 
