@@ -51,6 +51,15 @@
 * https://github.com/jwasham/coding-interview-university/blob/master/README.md
 * https://github.com/yangshun/tech-interview-handbook/tree/master/design
 
+## Behavioral
+
+* Tell me a time when you were not happy with the direction in which the project was going.
+* What is the most difficult thing technically that you have worked on.
+* What is your ambition, what sort of plan you have it for it.
+* A time when you had to disagree with the team.
+* A time when you went above & beyond to help your team.
+* Where you had to make a decision without consulting your manager
+
 ## Naman's question list
 
 ```
