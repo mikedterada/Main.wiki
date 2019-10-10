@@ -1,5 +1,11 @@
 # InterviewPrep
 
+## Veterans specifically
+
+* Try to avoid using "we" in your STAR answers. Be very clear on what you did and your role in something.
+* Make a list of key bullet points that you want to touch on in your story and make sure you hit them.
+* Sell yourself. Your interviewer doesn't know if you're great or terrible. You need to show them using your words how great you are.
+
 ## Videos
 
 * [CS Dojo](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
