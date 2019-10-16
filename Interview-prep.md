@@ -10,6 +10,7 @@
 * Sell yourself. Your interviewer doesn't know if you're great or terrible. You need to show them using your words how great you are.
 * Don't be put off if the interviewer goes right into it. That's a common practice where I work, because we want to give you as much time as possible. If you do well, we'll talk at the end.
 * Keep attending meetups and getting to know people. The first time you meet someone, people aren't likely to go out of their way to help you unless it's really easy like answering some questions. But after 10+ meetings, we're happy to you about opportunities we know of, to do mock interviews, or refer you. And remember, referrals aren't just at companies we've worked at, most of us know people who are at a few tech companies.
+* Linkedin is different for us. Use it to keep track of your old colleagues and people you'd like to keep in touch with. 
 
 ## Videos
 
