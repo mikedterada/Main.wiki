@@ -8,6 +8,7 @@
 * Make a list of key bullet points that you want to touch on in your story and make sure you hit them when practicing your interview questions.
   * Example: Ambush in fallujah. Moved our gun truck because no one else was being decisive, it was the right thing at the time, and with the benefit of hindsight was the correct move.
 * Sell yourself. Your interviewer doesn't know if you're great or terrible. You need to show them using your words how great you are.
+* Don't be put off if the interviewer goes right into it. That's a common practice where I work, because we want to give you as much time as possible. If you do well, we'll talk at the end.
 
 ## Videos
 
