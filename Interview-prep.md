@@ -9,6 +9,7 @@
   * Example: Ambush in fallujah. Moved our gun truck because no one else was being decisive, it was the right thing at the time, and with the benefit of hindsight was the correct move.
 * Sell yourself. Your interviewer doesn't know if you're great or terrible. You need to show them using your words how great you are.
 * Don't be put off if the interviewer goes right into it. That's a common practice where I work, because we want to give you as much time as possible. If you do well, we'll talk at the end.
+* Keep attending meetups and getting to know people. The first time you meet someone, people aren't likely to go out of their way to help you unless it's really easy like answering some questions. But after 10+ meetings, we're happy to you about opportunities we know of, to do mock interviews, or refer you.
 
 ## Videos
 
