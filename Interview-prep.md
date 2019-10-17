@@ -4,7 +4,7 @@
 
 * Try to avoid using "we" in your STAR answers. Be very clear on what you did and your role in something. Every time you use we, I have to ask a follow up question about what you specifically did.
 * Avoid acronyms whenever possible and have someone listen to your STAR answers so they can give you feedback if you're including too many acronyms.
-  * For example, say infantry instead of 11b, or job instead of mos. Don't tell someone about your OEF deployment when you were at a FOB Dreamland as QRF for Delta.
+  * For example, say infantry instead of 11b, or job instead of mos. Don't tell someone about your OEF deployment when you were at a FOB Dreamland as QRF for Delta as an AG on a 240.
 * Make a list of key bullet points that you want to touch on in your story and make sure you hit them when practicing your interview questions.
   * Example: Ambush in fallujah. 
     * Moved our gun truck because no one else was being decisive to get into the fight. Normally we'd wait for someone to tell us where to go, but since we were in a truck it was a reversible decision.
