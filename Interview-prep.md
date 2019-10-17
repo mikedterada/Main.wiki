@@ -8,8 +8,10 @@
 * Make a list of key bullet points that you want to touch on in your story and make sure you hit them when practicing your interview questions.
   * Example: Ambush in fallujah. 
     * Moved our gun truck because no one else was being decisive to get into the fight. Normally we'd wait for someone to tell us where to go, but since we were in a truck it was a reversible decision.
+* Understand your audience. When you're asked a soft skills question, your answer needs to be to the point. This isn't a long rambling story you'd tell your buddies that begins with "so no shit, there I was".
+  * Understand what your interviewer wants out of the story. I'm trying to hit 2-3 bullet points I can present to other interviews that show why we should hire you. If I don't get those bullet points out of a story, we just wasted 3-5 minutes.
 * Sell yourself. Your interviewer doesn't know if you're great or terrible. You need to show them using your words how great you are.
-* Don't be put off if the interviewer goes right into it. That's a common practice where I work, because we want to give you as much time as possible. If you do well, we'll talk at the end.
+* Don't be put off if the interviewer goes right into it. That's a common practice where I work, because we want to give you as much time as possible. If you do well, we'll talk at the end. If you needed an extra 2-3 minutes to finish the coding problem, it doesn't really help you that you're now excited to work at a company where we aren't going to hire you.
 * Keep attending meetups and getting to know people. The first time you meet someone, people aren't likely to go out of their way to help you unless it's really easy like answering some questions. But after 10+ meetings, we're happy to you about opportunities we know of, to do mock interviews, or refer you. And remember, referrals aren't just at companies we've worked at, most of us know people who are at a few tech companies.
 * Linkedin is different for us. Use it to keep track of your old colleagues and people you'd like to keep in touch with. 
 
