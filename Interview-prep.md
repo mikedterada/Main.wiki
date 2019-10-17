@@ -21,7 +21,11 @@
 
 ### Tech interview:
 * Practice. Leetcode, hackerrank.
-  * Sometimes it seems like there is currently an arms race between interviewers and interviewees and the bar for difficult interviews keeps going up. A friend of mine was asked 2 leetcode hards in a 45 minute interview recently. If he hadn't seen that problem, he wouldn't be getting hired and being given over 100k pay raise.
+  * Sometimes it seems like there is currently an arms race between interviewers and interviewees and the bar for difficult interviews keeps going up. A friend of mine was asked 2 leetcode hards in a 45 minute interview recently. If he hadn't seen both of the problems before, he wouldn't be getting hired and being given over 100k pay raise.
+* Finish the problem. It's better to brute force something than spend 20 minutes trying to think up the optimal solution.
+  * If you don't have working code at the end of the problem, it becomes difficult for me to advocate for you to be hired.
+  * If you're seen the problem/similar problem before, go ahead and give the optimal solution. It's up to you to tell the interviewer if you've seen it before or not. Usually we have follow on questions that we'll ask to see your comprehension of the problem and so you having done something before isn't a huge deal.
+* Don't blindly trust your interviewer. For example: if they say that single letter variables are okay, don't believe them. The issue is that your interviewer will group with the other reviewers and those people will look at your code as well. They won't really care that the interviewer said it was okay to use a, b, c, d as your variables because it's just not a good coding practice.
 
 ## Videos
 
