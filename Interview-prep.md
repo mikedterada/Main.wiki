@@ -3,6 +3,7 @@
 ## Veterans specifically
 
 * Try to avoid using "we" in your STAR answers. Be very clear on what you did and your role in something. Every time you use we, I have to ask a follow up question about what you specifically did.
+  * For example, don't say we achieved 100% on a review. Tell me about your part of it, and what you did to make sure you received 100%. If you stayed up until 2 am with a sharpie coloring in all of the black parts of a gun or if you acquired some machine gun parts from another company, tell me what you specifically did.
 * Avoid acronyms whenever possible and have someone listen to your STAR answers so they can give you feedback if you're including too many acronyms.
   * For example, say infantry instead of 11b, or job instead of mos. Don't tell someone about your OEF deployment when you were at a FOB Dreamland as QRF for Delta as an AG on a 240.
 * Make a list of key bullet points that you want to touch on in your story and make sure you hit them when practicing your interview questions.
@@ -10,7 +11,7 @@
     * Moved our gun truck because no one else was being decisive to get into the fight. Normally we'd wait for someone to tell us where to go, but since we were in a truck it was a reversible decision.
 * Understand your audience. When you're asked a soft skills question, your answer needs to be to the point. This isn't a long rambling story you'd tell your buddies that begins with "so no shit, there I was".
   * Understand what your interviewer wants out of the story. I'm trying to hit 2-3 bullet points I can present to other interviews that show why we should hire you. If I don't get those bullet points out of a story, we just wasted 3-5 minutes.
-* Sell yourself. Your interviewer doesn't know if you're great or terrible. You need to show them using your words how great you are.
+* Give examples. I gave a lot of specific things that I did, or that you can do. Be specific and don't use high level, hand wavy examples. A large part of my day is spent turning hand wavy bullshit into an if/else statement so I have a pretty decent bullshit meter. 
 * Don't be put off if the interviewer goes right into it. That's a common practice where I work, because we want to give you as much time as possible. If you do well, we'll talk at the end. If you needed an extra 2-3 minutes to finish the coding problem, it doesn't really help you that you're now excited to work at a company where we aren't going to hire you.
 * Keep attending meetups and getting to know people. The first time you meet someone, people aren't likely to go out of their way to help you unless it's really easy like answering some questions. But after 10+ meetings, we're happy to you about opportunities we know of, to do mock interviews, or refer you. And remember, referrals aren't just at companies we've worked at, most of us know people who are at a few tech companies.
 * Linkedin is different for us. Use it to keep track of your old colleagues and people you'd like to keep in touch with. 
