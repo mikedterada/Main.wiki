@@ -26,6 +26,7 @@
 * Finish the problem. It's better to brute force something than spend 20 minutes trying to think up the optimal solution.
   * If you don't have working code at the end of the problem, it becomes difficult for me to advocate for you to be hired.
   * If you're seen the problem/similar problem before, go ahead and give the optimal solution. It's up to you to tell the interviewer if you've seen it before or not. Usually we have follow on questions that we'll ask to see your comprehension of the problem and so you having done something before isn't a huge deal.
+  * I've seen an interview where everyone was inclined until we realized that the interviewee didn't actually finish any of the coding questions. It's okay to not do well on 1 interview and be borderline on another if you crush the rest.
 * Don't blindly trust your interviewer. For example: if they say that single letter variables are okay, don't believe them. The issue is that your interviewer will group with the other reviewers and those people will look at your code as well. They won't really care that the interviewer said it was okay to use a, b, c, d as your variables because it's just not a good coding practice.
 
 ## Videos
