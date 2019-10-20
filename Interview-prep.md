@@ -2,6 +2,8 @@
 
 ## Veterans specifically
 
+PPT version: https://docs.google.com/presentation/d/1wzfPgPAGU0nYbmuxnMr1rcKCddiOJg8gt9labrdd9UA/edit?usp=sharing
+
 ### Soft skills
 
 * Try to avoid using "we" in your STAR answers. Be very clear on what you did and your role in something. Every time you use we, I have to ask a follow up question about what you specifically did.
