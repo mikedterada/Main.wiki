@@ -58,6 +58,8 @@ PPT version: https://docs.google.com/presentation/d/1wzfPgPAGU0nYbmuxnMr1rcKCddi
 * https://github.com/checkcheckzz/system-design-interview
 * https://www.freecodecamp.org/news/how-to-system-design-dda63ed27e26/
 * https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444
+* https://dancres.github.io/Pages/
+* https://github.com/papers-we-love/papers-we-love/blob/master/distributed_systems/README.md
 
 ## Amazon
 
