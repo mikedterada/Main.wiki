@@ -30,6 +30,7 @@
 * Do you have gas for heat/cooking?
 * Hardwood floors vs carpet
 * Landscaping? Trees?
+** There should be white curb marks for where your water is, are there trees between that and the house?
 
 ## Is a view important to you?
 
@@ -135,10 +136,15 @@
 
 # The neighborhood
 
-* Are the neighbors friendly? Weekends are popular time to do yardwork for homeowners, are any of them around when you visit the house?
+* Are the neighbors friendly? Weekend mornings (~ 10 am) are popular time to do yardwork for homeowners, are any of them around when you visit the house?
 * Are any of the lots overgrown with weeds or have boarded up windows?
 * Are there a lot of cars parked around?
 * Take a walk in the neighborhood, do people speed?
+
+## Schools
+
+* If the house is near a school, can you hear kids during the day? Is that ok?
+* Are you on the main bus or pickup route for kids? Will they walk through your yard?
 
 # Special considerations
 
