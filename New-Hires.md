@@ -20,6 +20,10 @@
 
 * Programming isn't about being a lone coder coming up with brilliant solutions by yourself. This is a team event. Ask your subject matter experts (SME) for advice on things, ask people for design docs, look through the code and ask questions when you don't understand things. Get designs reviewed by people who understand the system.
 
+## Focus on the project and not the technology
+
+* View the technology as a hammer or screwdriver. You use the appropriate technology for the job. You don't use a hammer when a feather duster is appropriate.
+
 ## Start good habits
 
 My morning:
