@@ -29,5 +29,7 @@ My morning:
 * Read emails
 * Read code reviews
 * Actually start "working"
+* Keep leetcoding, once you stop it's really hard to pick it back up
+* Read [books](https://github.com/mikedterada/Main/wiki/Reading-list)/blogs
 
 Periodically through the day, make sure our new hires aren't blocked.
