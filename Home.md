@@ -14,6 +14,7 @@ Welcome! This is where I have my ramblings and store collected information.
 
 #### Once you have a job
 
+* [New hires](https://github.com/mikedterada/Main/wiki/New-Hires)
 * [Average day as a software engineer](https://github.com/mikedterada/Main/wiki/Average-day)
 * [Continuing education](https://github.com/mikedterada/Main/wiki/Continuing-education)
 * [Reading list](https://github.com/mikedterada/Main/wiki/Reading-list)
