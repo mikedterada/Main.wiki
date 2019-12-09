@@ -19,3 +19,15 @@
 ## No one is an island
 
 * Programming isn't about being a lone coder coming up with brilliant solutions by yourself. This is a team event. Ask your subject matter experts (SME) for advice on things, ask people for design docs, look through the code and ask questions when you don't understand things. Get designs reviewed by people who understand the system.
+
+## Start good habits
+
+My morning:
+
+* Get coffee/water
+* Read instant messenger
+* Read emails
+* Read code reviews
+* Actually start "working"
+
+Periodically through the day, make sure our new hires aren't blocked.
