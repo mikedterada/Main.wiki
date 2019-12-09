@@ -29,7 +29,13 @@ My morning:
 * Read emails
 * Read code reviews
 * Actually start "working"
+
+In general:
+
 * Keep leetcoding, once you stop it's really hard to pick it back up
 * Read [books](https://github.com/mikedterada/Main/wiki/Reading-list)/blogs
+* Sleep 8-9 hours a night
+* Exercise at least 3 times a week
+* Use flux or nightshift on your computer
 
 Periodically through the day, make sure our new hires aren't blocked.
