@@ -1,4 +1,8 @@
-Dynamic Programming - in english
+Dynamic Programming
+
+Top Down:
+
+Bottom Up:
 
 
 # Resources
