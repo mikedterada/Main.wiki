@@ -12,9 +12,12 @@ Dynamic Programming - in english
 # Problems
 
 * Climbing Stairs - https://leetcode.com/problems/climbing-stairs/
+** https://www.youtube.com/watch?v=5o-kdjv7FD0
 * Coin Change - https://leetcode.com/problems/coin-change/
 * Longest Increasing Subsequence - https://leetcode.com/problems/longest-increasing-subsequence/
+** https://www.youtube.com/watch?v=CE2b_-XfVDk
 * Longest Common Subsequence - https://leetcode.com/problems/longest-common-subsequence/
+** https://www.youtube.com/watch?v=NnD96abizww
 * Word Break Problem - https://leetcode.com/problems/word-break/
 * Combination Sum - https://leetcode.com/problems/combination-sum-iv/
 * House Robber - https://leetcode.com/problems/house-robber/
