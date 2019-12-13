@@ -1,6 +1,12 @@
 Dynamic Programming - in english
 
 
+# Resources
+
+* https://news.ycombinator.com/item?id=19395578
+* https://avikdas.com/2019/04/15/a-graphical-introduction-to-dynamic-programming.html
+* https://www.youtube.com/watch?v=OQ5jsbhAv_M
+* https://www.reddit.com/r/cscareerquestions/comments/chs1aq/dynamic_programming_cheatsheet/
 
 # Problems
 
