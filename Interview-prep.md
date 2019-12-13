@@ -14,12 +14,6 @@ PPT version: https://docs.google.com/presentation/d/1wzfPgPAGU0nYbmuxnMr1rcKCddi
 * [SOLID principles of agile design](https://www.youtube.com/watch?v=TMuno5RZNeE)
 * [Leetcode](https://leetcode.com/discuss/interview-question/object-oriented-design/?currentPage=1&orderBy=hot&query=)
 
-## DP
-
-* https://news.ycombinator.com/item?id=19395578
-* https://avikdas.com/2019/04/15/a-graphical-introduction-to-dynamic-programming.html
-* [MIT explanation of DP](https://www.youtube.com/watch?v=OQ5jsbhAv_M)
-
 ## System design
 
 * https://github.com/shashank88/system_design/blob/master/README.md
@@ -398,3 +392,4 @@ Heap
 * https://www.geeksforgeeks.org/must-do-coding-questions-for-companies-like-amazon-microsoft-adobe/
 * https://web.stanford.edu/class/cs9/#information
 * https://jeremyaguilon.me/blog/visualizing_four_key_interview_algorithms
+* https://www.reddit.com/r/cscareerquestions/comments/e9zgok/my_experience_and_things_i_learned_along_the_way/
