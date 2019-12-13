@@ -17,17 +17,18 @@ Bottom Up:
 
 # Problems
 
-* Climbing Stairs - https://leetcode.com/problems/climbing-stairs/
+* [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
   * https://www.youtube.com/watch?v=5o-kdjv7FD0
-* Coin Change - https://leetcode.com/problems/coin-change/
-* Longest Increasing Subsequence - https://leetcode.com/problems/longest-increasing-subsequence/
+* [Coin Change](https://leetcode.com/problems/coin-change/)
+* [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
   * https://www.youtube.com/watch?v=CE2b_-XfVDk
-* Longest Common Subsequence - https://leetcode.com/problems/longest-common-subsequence/
+* [Minimum path sum](https://leetcode.com/problems/minimum-path-sum/)
+* [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
   * https://www.youtube.com/watch?v=NnD96abizww
-* Word Break Problem - https://leetcode.com/problems/word-break/
-* Combination Sum - https://leetcode.com/problems/combination-sum-iv/
-* House Robber - https://leetcode.com/problems/house-robber/
-* House Robber II - https://leetcode.com/problems/house-robber-ii/
-* Decode Ways - https://leetcode.com/problems/decode-ways/
-* Unique Paths - https://leetcode.com/problems/unique-paths/
-* Jump Game - https://leetcode.com/problems/jump-game/
+* [Word Break Problem](https://leetcode.com/problems/word-break/)
+* [Combination Sum](https://leetcode.com/problems/combination-sum-iv/)
+* [House Robber](https://leetcode.com/problems/house-robber/)
+* [House Robber II](https://leetcode.com/problems/house-robber-ii/)
+* [Decode Ways](https://leetcode.com/problems/decode-ways/)
+* [Unique Paths](https://leetcode.com/problems/unique-paths/)
+* [Jump Game](https://leetcode.com/problems/jump-game/)
