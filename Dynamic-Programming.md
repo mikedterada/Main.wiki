@@ -1,5 +1,7 @@
 Dynamic Programming
 
+[errichto "what is dynamic programming"](https://www.youtube.com/watch?v=YBSt1jYwVfU)
+
 Top Down:
 
 Bottom Up:
