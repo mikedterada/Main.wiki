@@ -23,6 +23,7 @@ Bottom Up:
 * [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
   * https://www.youtube.com/watch?v=CE2b_-XfVDk
 * [Minimum path sum](https://leetcode.com/problems/minimum-path-sum/)
+  * https://youtu.be/YBSt1jYwVfU?t=854
 * [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
   * https://www.youtube.com/watch?v=NnD96abizww
 * [Word Break Problem](https://leetcode.com/problems/word-break/)
