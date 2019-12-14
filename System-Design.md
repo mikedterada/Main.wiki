@@ -1,0 +1,15 @@
+# Documents
+
+* https://github.com/shashank88/system_design/blob/master/README.md
+* https://github.com/donnemartin/system-design-primer
+* https://github.com/tuliren/grokking-system-design
+* https://blog.pramp.com/how-to-succeed-in-a-system-design-interview-27b35de0df26
+* https://hackernoon.com/anatomy-of-a-system-design-interview-4cb57d75a53f
+* https://github.com/checkcheckzz/system-design-interview
+* https://www.freecodecamp.org/news/how-to-system-design-dda63ed27e26/
+* https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444
+* https://dancres.github.io/Pages/
+* https://github.com/papers-we-love/papers-we-love/blob/master/distributed_systems/README.md
+* https://www.freecodecamp.org/news/how-to-system-design-dda63ed27e26/
+
+# Vidos
