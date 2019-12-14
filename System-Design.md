@@ -7,6 +7,7 @@
 * http://highscalability.com/ 
 * System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
 * Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
+* Tushar Roy https://www.youtube.com/playlist?list=PLrmLmBdmIlps7GJJWW9I7N0P0rB0C3eY2
 
 # Haven't spent time looking at yet
 
