@@ -12,6 +12,7 @@ Welcome! This is where I have my ramblings and store collected information.
 
 * [Interview Prep](https://github.com/mikedterada/Main/wiki/Interview-prep)
 * [Dynamic Programming](https://github.com/mikedterada/Main/wiki/Dynamic-Programming)
+* [System Design](https://github.com/mikedterada/Main/wiki/System-Design)
 
 #### Once you have a job
 
