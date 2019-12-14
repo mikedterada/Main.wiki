@@ -4,6 +4,7 @@
 
 * https://github.com/shashank88/system_design/blob/master/README.md
 * https://github.com/donnemartin/system-design-primer
+* http://highscalability.com/ 
 * System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
 * Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
 
