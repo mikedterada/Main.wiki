@@ -35,3 +35,5 @@ Bottom Up:
 * [Unique Paths](https://leetcode.com/problems/unique-paths/)
 * [Jump Game](https://leetcode.com/problems/jump-game/)
 * [Paint house](https://leetcode.com/problems/paint-house/)
+* [Skyline](https://leetcode.com/problems/the-skyline-problem/)
+  * https://www.youtube.com/watch?v=GSBLe8cKu0s
