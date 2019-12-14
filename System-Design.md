@@ -1,6 +1,6 @@
 # Documents
 
-# Have looked at and are decent
+# Have looked at and are useful
 
 * https://github.com/shashank88/system_design/blob/master/README.md
 * https://github.com/donnemartin/system-design-primer
