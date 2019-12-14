@@ -12,4 +12,10 @@
 * https://github.com/papers-we-love/papers-we-love/blob/master/distributed_systems/README.md
 * https://www.freecodecamp.org/news/how-to-system-design-dda63ed27e26/
 
-# Vidos
+# Videos
+
+* [SOLID principles of agile design](https://www.youtube.com/watch?v=TMuno5RZNeE)
+* [Leetcode](https://leetcode.com/discuss/interview-question/object-oriented-design/?currentPage=1&orderBy=hot&query=)
+
+* System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
+* Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
