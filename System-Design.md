@@ -1,7 +1,14 @@
 # Documents
 
+# Have looked at and are decent
+
 * https://github.com/shashank88/system_design/blob/master/README.md
 * https://github.com/donnemartin/system-design-primer
+* System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
+* Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
+
+# Haven't spent time looking at yet
+
 * https://github.com/tuliren/grokking-system-design
 * https://blog.pramp.com/how-to-succeed-in-a-system-design-interview-27b35de0df26
 * https://hackernoon.com/anatomy-of-a-system-design-interview-4cb57d75a53f
@@ -16,6 +23,3 @@
 
 * [SOLID principles of agile design](https://www.youtube.com/watch?v=TMuno5RZNeE)
 * [Leetcode](https://leetcode.com/discuss/interview-question/object-oriented-design/?currentPage=1&orderBy=hot&query=)
-
-* System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
-* Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
