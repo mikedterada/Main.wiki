@@ -27,6 +27,7 @@ Bottom Up:
 * [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
   * https://www.youtube.com/watch?v=NnD96abizww
 * [Word Break Problem](https://leetcode.com/problems/word-break/)
+  * https://www.youtube.com/watch?v=WepWFGxiwRs
 * [Combination Sum](https://leetcode.com/problems/combination-sum-iv/)
 * [House Robber](https://leetcode.com/problems/house-robber/)
 * [House Robber II](https://leetcode.com/problems/house-robber-ii/)
