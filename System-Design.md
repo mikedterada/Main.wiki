@@ -5,6 +5,7 @@
 * https://github.com/shashank88/system_design/blob/master/README.md
 * https://github.com/donnemartin/system-design-primer
 * http://highscalability.com/
+* https://news.ycombinator.com/item?id=22011743
 
 ## Videos
 * System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
