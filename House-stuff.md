@@ -14,3 +14,8 @@
 * Where is the gas cutoff? Do you have a gas key?
 * Do you have know where the electric box is and how to cut off power?
 * Poison control number - (800) 222-1222
+
+## Bellevue
+* Curb cuts (insert link)
+* [Accessory Structures](https://bellevuewa.gov/city-government/departments/development/zoning-and-land-use/zoning-requirements/accessory-structures)
+* Asphalt or concrete driveway?
