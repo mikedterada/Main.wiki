@@ -10,6 +10,7 @@
 * Museum of pop culture
 * Seattle Art Museum
 * Seattle Asian Art Museum
+* Pike Place tour (gum wall, walk around the market)
 
 # Places to eat
 
