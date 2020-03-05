@@ -19,3 +19,8 @@
 * Curb cuts (insert link)
 * [Accessory Structures](https://bellevuewa.gov/city-government/departments/development/zoning-and-land-use/zoning-requirements/accessory-structures)
 * Asphalt or concrete driveway?
+
+### Dispose of waste
+
+* [Electronic waste](https://ecology.wa.gov/Waste-Toxics/Reducing-recycling-waste/Electronics): 14917 NE 20th, Bellevue WA 98007
+* [Oil/Fire extinguishers](https://kingcounty.gov/depts/dnrp/solid-waste/facilities/transfer/factoria-transfer.aspx): 13800 SE 32nd St, Bellevue, WA 98005
