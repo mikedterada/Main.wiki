@@ -1,0 +1,1 @@
+https://web.archive.org/web/20200309213012/https://bugs.xdavidhu.me/google/2020/03/08/the-unexpected-google-wide-domain-check-bypass/
