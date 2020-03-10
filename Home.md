@@ -29,6 +29,7 @@ Welcome! This is where I have my ramblings and store collected information.
 ### I'm old
 
 * [Things gone in life](https://github.com/mikedterada/Main/wiki/Things-gone)
+* [Errata](https://github.com/mikedterada/Main/wiki/Errata)
 
 #### House stuff
 
