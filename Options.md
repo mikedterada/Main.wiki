@@ -9,7 +9,7 @@ https://www.reddit.com/r/wallstreetbets/comments/flzwq3/a_brief_introduction_to_
 
 [View unusual activity](https://www.barchart.com/options/unusual-activity/etfs?orderBy=volume&orderDir=desc)
 
-[Option alpha for some basic options classes](Optionalpha.com)
+[Option alpha for some basic options classes if you like videos. Better for people who aren't just YOLOing in](Optionalpha.com)
 
 https://twitter.com/WSBgod
 
@@ -21,9 +21,11 @@ Sign up for a real broker so you can see volume of options at each strike price.
 
 Don't 100% all in to a single position/price. Have at least 3 positions. If you want all SPY, get multiple valuations or expiration rates. Don't ever yolo in on SPY calls -20 points expiring in a week because you read something about witches making the market go up.
 
-You can make educated guesses on overall industry trends if you're early, eg ZM going up because of wfh, CCL going down because of plague ships, DAL going down because of no travel. But, you can't predict the daily/weekly fluctuations when something goes up 20% for no apparent reason.
+You can make educated guesses on overall industry trends if you're early, eg ZM going up because of wfh, CCL going down because of plague ships, DAL going down because of no travel. But, you can't predict the daily/weekly fluctuations when something goes up 20% for no apparent reason. Therefore, buy options that expire 2-3 months out.
 
-Therefore, buy options that expire 1-2 months out and start profit taking if you get to 50% up, because 50% up is crazy good. This gives you some time to absorb the fluctuations and profit take. Remember, even if you miss some of the upside, you made 50% which is a decade of normal gains.
+Have a plan for selling before you're in the moment of numbers flying up and down while trading. Sell 1/4 of your shares if you're up 20%, or half at 50% or half at 100% and when you want to exit if you have losses. Have a plan and set your limits BEFORE you're up/down money so that you can think clearly and not on emotion. If you're just riding that fucker until expiration, that's totally fine also, but plan for it ahead of time.
+
+That said, be flexible on your plan if there are major news events (corona virus during the bull market, vaccine being produced during corona virus market). Don't change your plan based on the market randomly swinging up or down though.
 
 Price you purchase at is more important than FOMO if OTM, you can't profit if you buy too high.
 
@@ -41,6 +43,9 @@ https://www.reddit.com/r/wallstreetbets/comments/fm783z/the_wallstreetbets_bears
 Search for the stock ticker you're about to buy before you buy it
 ZOOM instead of ZM
 People who buy calls in JNUG
+
+Don't fuck with levered ETFs unless you know what you're doing
+https://www.etf.com/sections/features-and-news/dont-buy-and-hold-leveraged-etfs?nopaging=1
 
 Most of the people (including me) that you see way up on gains will get completely wiped out when the market bottoms out/turns bullish because we're doing really risky bets. Pull money out at least once a month.
 
