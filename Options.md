@@ -9,6 +9,10 @@ https://www.reddit.com/r/wallstreetbets/comments/flzwq3/a_brief_introduction_to_
 
 [View unusual activity](https://www.barchart.com/options/unusual-activity/etfs?orderBy=volume&orderDir=desc)
 
+[Option alpha](Optionalpha.com)
+
+Every broker has an "education" section with basic information on options. eg TDAmeritrade > education
+
 ## Notes
 
 Sign up for a real broker so you can see volume of options at each strike price.
