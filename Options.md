@@ -1,7 +1,7 @@
 /u/PornstarDraven
 > MSFT is free money i don't see how anyone thinks otherwise, it literally is impossible for it to not hit 00
 
-= Resources =
+## Resources
 
 https://www.removeddit.com/r/wallstreetbets/comments/44u0fk/guide_to_not_being_an_options_retard/
 
@@ -9,11 +9,9 @@ https://www.reddit.com/r/wallstreetbets/comments/flzwq3/a_brief_introduction_to_
 
 [View unusual activity](https://www.barchart.com/options/unusual-activity/etfs?orderBy=volume&orderDir=desc)
 
-= Notes =
+## Notes
 
 Sign up for a real broker so you can see volume of options at each strike price.
-
-
 
 Don't 100% all in to a single position/price. Have at least 3 positions. If you want all SPY, get multiple valuations or expiration rates. Don't ever yolo in on SPY calls -20 points expiring in a week because you read something about witches making the market go up.
 
@@ -31,7 +29,7 @@ https://www.reddit.com/r/wallstreetbets/comments/axppbo/can_somebody_eli5_whats_
 Theta will fuck you
 https://www.reddit.com/r/wallstreetbets/comments/880jhv/educational_greeks_101/
 
-Don't follow this sub blindly
+Don't follow /r/wallstreetbets blindly
 https://www.reddit.com/r/wallstreetbets/comments/fm783z/the_wallstreetbets_bears_survive_the_quad_witch/
 
 Search for the stock ticker you're about to buy before you buy it
