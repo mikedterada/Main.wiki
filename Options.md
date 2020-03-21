@@ -9,7 +9,9 @@ https://www.reddit.com/r/wallstreetbets/comments/flzwq3/a_brief_introduction_to_
 
 [View unusual activity](https://www.barchart.com/options/unusual-activity/etfs?orderBy=volume&orderDir=desc)
 
-[Option alpha](Optionalpha.com)
+[Option alpha for some basic options classes](Optionalpha.com)
+
+https://twitter.com/WSBgod
 
 Every broker has an "education" section with basic information on options. eg TDAmeritrade > education
 
