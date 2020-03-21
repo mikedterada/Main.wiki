@@ -1,5 +1,5 @@
 /u/PornstarDraven
-> MSFT is free money i don't see how anyone thinks otherwise, it literally is impossible for it to not hit 00
+> MSFT is free money i don't see how anyone thinks otherwise, it literally is impossible for it to not hit 200
 
 ## Resources
 
