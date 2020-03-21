@@ -1,19 +1,19 @@
-wsb
-
 /u/PornstarDraven
-MSFT is free money i don't see how anyone thinks otherwise, it literally is impossible for it to not hit $200
+> MSFT is free money i don't see how anyone thinks otherwise, it literally is impossible for it to not hit 00
 
-
+= Resources =
 
 https://www.removeddit.com/r/wallstreetbets/comments/44u0fk/guide_to_not_being_an_options_retard/
 
 https://www.reddit.com/r/wallstreetbets/comments/flzwq3/a_brief_introduction_to_stocks_and_options_for_my/
 
+[View unusual activity](https://www.barchart.com/options/unusual-activity/etfs?orderBy=volume&orderDir=desc)
 
+= Notes =
 
 Sign up for a real broker so you can see volume of options at each strike price.
 
-https://www.barchart.com/options/unusual-activity/etfs?orderBy=volume&orderDir=desc
+
 
 Don't 100% all in to a single position/price. Have at least 3 positions. If you want all SPY, get multiple valuations or expiration rates. Don't ever yolo in on SPY calls -20 points expiring in a week because you read something about witches making the market go up.
 
