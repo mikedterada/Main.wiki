@@ -22,6 +22,8 @@ https://news.ycombinator.com/item?id=21516311
 
 https://news.ycombinator.com/item?id=13414776
 
+https://towardsdatascience.com/end-to-end-distributed-ml-using-aws-emr-apache-spark-pyspark-and-mongodb-tutorial-with-4d1077f68381
+
 # Courses to take
 
 [Coursera ML](https://www.coursera.org/learn/machine-learning)
