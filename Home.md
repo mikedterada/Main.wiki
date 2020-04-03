@@ -7,6 +7,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Software Engineer](https://github.com/mikedterada/Main/wiki/Becoming-a-software-engineer)
 * [Software Engineer Manager](https://github.com/mikedterada/Main/wiki/Becoming-a-software-engineer-manager)
 * [Solution Architect](https://github.com/mikedterada/Main/wiki/Become-a-solutions-architect)
+* [Machine Learning Engineer](https://github.com/mikedterada/Main/wiki/Machine-Learning)
 
 #### Getting a job
 
