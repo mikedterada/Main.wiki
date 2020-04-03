@@ -4,8 +4,6 @@ https://developers.google.com/machine-learning/guides/rules-of-ml
 
 https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
 
-https://developers.google.com/machine-learning/guides/rules-of-ml
-
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 
 https://cloud.google.com/solutions/machine-learning/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
