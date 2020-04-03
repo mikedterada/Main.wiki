@@ -1,5 +1,29 @@
-Things to read
+# Things to read
 
 https://developers.google.com/machine-learning/guides/rules-of-ml
 
 https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
+
+https://developers.google.com/machine-learning/guides/rules-of-ml
+
+https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
+
+https://cloud.google.com/solutions/machine-learning/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
+
+https://martinfowler.com/articles/cd4ml.html
+
+https://news.ycombinator.com/item?id=19712465
+
+https://news.ycombinator.com/item?id=18298645
+
+https://news.ycombinator.com/item?id=13821217
+
+https://news.ycombinator.com/item?id=21516311
+
+https://news.ycombinator.com/item?id=13414776
+
+# Courses to take
+
+[Coursera ML](https://www.coursera.org/learn/machine-learning)
+
+[Coursera Deep Learning](https://www.coursera.org/specializations/deep-learning)
