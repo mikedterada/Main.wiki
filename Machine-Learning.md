@@ -28,6 +28,10 @@ https://docs.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines
 
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 
+# Testing/Validation
+
+https://intothedepthsofdataengineering.wordpress.com/2019/07/18/testing-your-machine-learning-ml-pipelines/
+
 # Courses to take
 
 [Coursera ML](https://www.coursera.org/learn/machine-learning)
