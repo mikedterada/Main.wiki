@@ -37,3 +37,11 @@ https://intothedepthsofdataengineering.wordpress.com/2019/07/18/testing-your-mac
 [Coursera ML](https://www.coursera.org/learn/machine-learning)
 
 [Coursera Deep Learning](https://www.coursera.org/specializations/deep-learning)
+
+# ML Pipeline
+
+Data Ingestion > Data Preparation > Model Training > Model Testing > Model Deployment > Model Scoring
+
+* Decouple training from scoring
+* Add performance monitoring at each step so we can monitor latency changes
+* Making the steps logically separated makes it easier to test
