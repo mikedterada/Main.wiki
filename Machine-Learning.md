@@ -22,6 +22,12 @@ https://news.ycombinator.com/item?id=13414776
 
 https://towardsdatascience.com/end-to-end-distributed-ml-using-aws-emr-apache-spark-pyspark-and-mongodb-tutorial-with-4d1077f68381
 
+# Pipeline examples
+
+https://docs.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines
+
+https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
+
 # Courses to take
 
 [Coursera ML](https://www.coursera.org/learn/machine-learning)
