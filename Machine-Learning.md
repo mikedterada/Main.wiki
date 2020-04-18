@@ -6,8 +6,6 @@ Data Ingestion > Data Preparation > Model Training > Model Testing > Model Deplo
 * Add performance monitoring at each step so we can monitor latency changes
 * Making the steps logically separated makes it easier to test
 
-![](https://imgur.com/a/qZwkWlI)
-
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
 # Things to read
