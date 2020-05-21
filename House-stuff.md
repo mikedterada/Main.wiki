@@ -2,11 +2,14 @@
 
 ## Handyman
 
-* How to fix a sticking door https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be
+* [How to fix a sticking door](https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be)
 * Handyman links https://www.reddit.com/r/HomeImprovement/comments/bwc78u/amazing_handyman_youtube_resource/
 * https://www.reddit.com/r/HomeImprovement/comments/1xeyuf/home_improvement_faq_my_first_toolbox/
 * https://www.reddit.com/r/HomeImprovement/wiki/maintenance
 * https://blog.feedspot.com/diy_youtube_channels/
+* [Hang a shelf](https://www.youtube.com/watch?v=UeXETC6inVo)
+* [Fix a running toilet](https://www.youtube.com/watch?v=MOKn9j6cmZ4)
+* [Fix a leaky faucet](https://www.youtube.com/watch?v=zMH61Yabdj0)
 
 ## General
 
