@@ -10,6 +10,7 @@
 * [Hang a shelf](https://www.youtube.com/watch?v=UeXETC6inVo)
 * [Fix a running toilet](https://www.youtube.com/watch?v=MOKn9j6cmZ4)
 * [Fix a leaky faucet](https://www.youtube.com/watch?v=zMH61Yabdj0)
+* [Sharpen a lawnmower blade once a year at least](https://www.youtube.com/watch?v=qFusHPPmOFo)
 
 ## General
 
