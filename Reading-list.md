@@ -35,3 +35,4 @@
 
 * https://randsinrepose.com/archives/shields-down/
 * https://www.joelonsoftware.com/2009/09/23/the-duct-tape-programmer/
+* https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
