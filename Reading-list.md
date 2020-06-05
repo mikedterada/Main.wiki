@@ -30,3 +30,8 @@
 ## Soft Skills
 * How to win friends and influence people
 * Managing your manager
+
+# Blog posts I liked enough to remember to put here
+
+* https://randsinrepose.com/archives/shields-down/
+* https://www.joelonsoftware.com/2009/09/23/the-duct-tape-programmer/
