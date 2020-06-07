@@ -10,4 +10,6 @@ https://www.spl.org/about-us/support-us/volunteer or substitute in your local li
 
 Look for homework helpers with your local schools
 
+https://www.seattleschools.org/families_communities/volunteer/volunteer_opportunities
+
 Go to coding meetups and mentor/mock interview.
