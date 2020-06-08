@@ -30,6 +30,7 @@
 ## Soft Skills
 * How to win friends and influence people
 * Managing your manager
+* [Non Violent Communication](https://www.amazon.com/Nonviolent-Communication-Language-Life-Changing-Relationships/dp/189200528X)
 
 # Blog posts I liked enough to remember to put here
 
