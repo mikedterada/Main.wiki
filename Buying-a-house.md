@@ -55,6 +55,8 @@
 * Where will you put your shoes? Guest shoes? What about when you have dirt on your shoes?
 * Do you want a video doorbell?
 * If your kids are outside and dirty, will they track mud all over your white carpet or is there somewhere to wash up?
+* How wide is the doorway? Can you get furniture in/out?
+* If you/your kids are muddy, how will you get in/out? Is there a mudroom?
 
 ## Bedrooms
 
@@ -64,6 +66,8 @@
 * Closet size
 * Do you want a full sized mirror?
 * Picture the bedrooms with a bed + dresser + other stuff in it, not just what the room is staged with. Is it big enough?
+* Can you get furniture in/out?
+* Are the doorways wide enough (do you have anyone with disabilities or an elderly person who needs a wheelchair that needs to fit through a doorway?)
 
 ## Kitchen
 
