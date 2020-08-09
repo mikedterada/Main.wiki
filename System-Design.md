@@ -6,6 +6,7 @@
 * https://github.com/donnemartin/system-design-primer
 * http://highscalability.com/
 * https://news.ycombinator.com/item?id=22011743
+* https://github.com/madd86/awesome-system-design
 
 ## Videos
 * System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
