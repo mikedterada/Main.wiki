@@ -21,6 +21,14 @@
 
 * Write things down so that you don't forget. Preferably in a company owned wiki/notes.
 
+## Things to do
+
+* Create a glossary for team specific knowledge
+* Create a system diagram at a high level and go more granular as you learn more
+* Create a list of what your team owns
+* How to wiki for services
+* Runbook for operations
+
 ## Take risks and learn new things
 
 * If you take on a task and go "oh shit I have no idea what I'm doing", that's a good thing because you're learning.
