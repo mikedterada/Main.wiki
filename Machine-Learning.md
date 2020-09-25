@@ -32,6 +32,12 @@ https://news.ycombinator.com/item?id=13414776
 
 https://towardsdatascience.com/end-to-end-distributed-ml-using-aws-emr-apache-spark-pyspark-and-mongodb-tutorial-with-4d1077f68381
 
+https://github.com/EthicalML/awesome-production-machine-learning
+
+https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf
+
+https://developers.google.com/machine-learning/crash-course/production-ml-systems
+
 # Pipeline examples
 
 https://docs.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines
