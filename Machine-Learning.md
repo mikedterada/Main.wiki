@@ -12,6 +12,8 @@ https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
 https://developers.google.com/machine-learning/guides/rules-of-ml
 
+https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline
+
 https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
 
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
