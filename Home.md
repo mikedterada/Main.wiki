@@ -28,7 +28,6 @@ Welcome! This is where I have my ramblings and store collected information.
 * [AWS Best Practices](https://github.com/mikedterada/Main/wiki/AWS)
 * [Team Building](https://github.com/mikedterada/Main/wiki/Team-building)
 * [My yearly comp](https://github.com/mikedterada/Main/wiki/Yearly-pay-raises)
-* [Machine Learning Engineering](https://github.com/mikedterada/Main/wiki/Machine-Learning-Engineering)
 
 ### I'm old
 
