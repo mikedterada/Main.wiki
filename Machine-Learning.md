@@ -32,6 +32,10 @@ https://news.ycombinator.com/item?id=21516311
 
 https://news.ycombinator.com/item?id=13414776
 
+https://news.ycombinator.com/item?id=22455009
+
+https://towardsdatascience.com/rendezvous-architecture-for-data-science-in-production-79c4d48f12b
+
 # Papers
 
 [Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
