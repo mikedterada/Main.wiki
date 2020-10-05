@@ -1,6 +1,6 @@
 # ML Pipeline
 
-Data Ingestion > Data Preparation > Model Training > Model Testing > Model Deployment > Model Scoring
+Data Ingestion > Data Cleaning > Data Validations > Data ready for model > Model Training > Model Testing > Model Deployment > Model Scoring
 
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
@@ -11,6 +11,11 @@ A machine learning pipeline generally refers to an automated (or partially autom
 #### Why do we want to use a machine learning pipeline? This seems like a lot of work.
 
 Many ML projects tend to be run out of jupyter notebooks or are adhoc experiments. An ML pipeline is an attempt to bring software engineering concepts of code reviews, code deployment, data deployment, data validations, integration tests, alarms, metrics, and rollbacks to our ML models/training.
+
+#### Data
+
+* Don't skip data validations/tests early on, it's difficult to figure out what's going what by the time it's in your model.
+* Understand the impact of dropping rows or adding NaN/zeroes before you do it.
 
 # Best practices
 
