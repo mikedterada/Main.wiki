@@ -2,17 +2,17 @@
 
 Data Ingestion > Data Preparation > Model Training > Model Testing > Model Deployment > Model Scoring
 
+* Add validations on data ingestion
 * Decouple training from scoring
 * Add performance monitoring at each step so we can monitor latency changes
 * Making the steps logically separated makes it easier to test
+* Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler.
 
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
 # Things to read
 
 https://developers.google.com/machine-learning/guides/rules-of-ml
-
-https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline
 
 https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
 
