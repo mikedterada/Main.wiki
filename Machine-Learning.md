@@ -2,23 +2,25 @@
 
 Data Ingestion > Data Preparation > Model Training > Model Testing > Model Deployment > Model Scoring
 
-* Add validations on data ingestion
-* Decouple training from scoring
-* Add performance monitoring at each step so we can monitor latency changes
-* Making the steps logically separated makes it easier to test
-* Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler.
-
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
-# Things to read
+# Best practices
 
-https://developers.google.com/machine-learning/guides/rules-of-ml
+* Add performance monitoring at each step so we can monitor latency changes
+* Making the steps logically separated makes it easier to test and find "breakpoints" in your system when you can reuse/validate/test things.
+* Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler because your data validations are decoupled from the model validations.
+
+# Read these, and think about them when doing your pipeline designs
+
+* [Google rules of ML](https://developers.google.com/machine-learning/guides/rules-of-ml)
+* [Google MLOps](https://cloud.google.com/solutions/machine-learning/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)
+* [Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
+
+# Things to read
 
 https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
 
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
-
-https://cloud.google.com/solutions/machine-learning/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
 
 https://martinfowler.com/articles/cd4ml.html
 
@@ -41,8 +43,6 @@ https://blog.maiot.io/12-factors-of-ml-in-production/
 https://towardsdatascience.com/devops-for-ml-and-other-half-truths-processes-and-tools-for-the-ml-life-cycle-b642ece2d6c0
 
 # Papers
-
-[Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
 
 [ML Pipelines MSFT](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf)
 
