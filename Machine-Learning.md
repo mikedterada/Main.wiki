@@ -4,6 +4,14 @@ Data Ingestion > Data Preparation > Model Training > Model Testing > Model Deplo
 
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
+#### What is a machine learning pipeline?
+
+A machine learning pipeline generally refers to an automated (or partially automated) solution to deploying and vending a machine learning model. It's similar in concept to a code deployment pipeline.
+
+#### Why do we want to use a machine learning pipeline? This seems like a lot of work.
+
+Many ML projects tend to be run out of jupyter notebooks or are adhoc experiments. An ML pipeline is an attempt to bring software engineering concepts of code reviews, code deployment, data deployment, data validations, integration tests, alarms, metrics, and rollbacks to our ML models/training.
+
 # Best practices
 
 * Add performance monitoring at each step so we can monitor latency changes
