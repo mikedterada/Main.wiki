@@ -36,6 +36,8 @@ https://news.ycombinator.com/item?id=22455009
 
 https://towardsdatascience.com/rendezvous-architecture-for-data-science-in-production-79c4d48f12b
 
+https://blog.maiot.io/12-factors-of-ml-in-production/
+
 # Papers
 
 [Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
