@@ -22,6 +22,7 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 * Add performance monitoring at each step so we can monitor latency changes
 * Making the steps logically separated makes it easier to test and find "breakpoints" in your system when you can reuse/validate/test things.
 * Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler because your data validations are decoupled from the model validations.
+* In general, try to do the simplest, fastest thing you possibly can, then iterate on it.
 
 ## Data
 * Talk to the data owners and make sure you're using the data in a reasonable way
