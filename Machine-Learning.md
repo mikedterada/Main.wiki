@@ -38,6 +38,8 @@ https://towardsdatascience.com/rendezvous-architecture-for-data-science-in-produ
 
 https://blog.maiot.io/12-factors-of-ml-in-production/
 
+https://towardsdatascience.com/devops-for-ml-and-other-half-truths-processes-and-tools-for-the-ml-life-cycle-b642ece2d6c0
+
 # Papers
 
 [Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
