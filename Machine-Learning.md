@@ -19,7 +19,7 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 
 # Best practices
 
-* Add performance monitoring at each step so we can monitor latency changes
+* Add performance monitoring at each step so we can monitor latency changes, success/failure by region/type, etc.
 * Making the steps logically separated makes it easier to test and find "breakpoints" in your system when you can reuse/validate/test things.
 * Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler because your data validations are decoupled from the model validations.
 * In general, try to do the simplest, fastest thing you possibly can, then iterate on it.
