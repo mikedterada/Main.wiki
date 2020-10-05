@@ -10,6 +10,10 @@ https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 * Making the steps logically separated makes it easier to test and find "breakpoints" in your system when you can reuse/validate/test things.
 * Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler because your data validations are decoupled from the model validations.
 
+## Data
+* Talk to the data owners and make sure you're using the data in a reasonable way
+* Sanity and spot check your data and make sure it isn't garbage.
+
 # Read these, and think about them when doing your pipeline designs
 
 * [Google rules of ML](https://developers.google.com/machine-learning/guides/rules-of-ml)
