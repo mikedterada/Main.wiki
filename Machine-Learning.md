@@ -32,13 +32,13 @@ I see this job as a number of different things coming together. It feels like be
 * Add performance monitoring at each step so we can monitor latency changes, success/failure by region/type, etc.
 * Making the steps logically separated makes it easier to test and find "breakpoints" in your system when you can reuse/validate/test things.
 * Testing each discrete step allows the tests to catch problems earlier, and allows the tests to be simpler because your data validations are decoupled from the model validations.
-* In general, try to do the simplest, fastest thing you possibly can, then iterate on it.
+* In general, try to do the simplest, fastest thing you possibly can, see if the results are worth anything, and iterate.
 
 ## Data
 
 * Talk to the data owners and make sure you're using the data in a reasonable way
 * Sanity and spot check your data and make sure it isn't garbage.
-* Don't skip data validations/tests early on, it's difficult to figure out what's going what by the time you're serving up results to your customer.
+* Don't skip data validations/tests early on. If you only discover things breaking when you're trying to serve your results to a customer, it's incredibly difficult to find the error.
 * Understand the impact of dropping rows or adding NaN/zeroes before you do it.
 
 # Must read. Read these, and think about them when doing your pipeline designs
