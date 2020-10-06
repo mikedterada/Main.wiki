@@ -104,6 +104,8 @@ https://docs.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines
 
 https://developers.google.com/machine-learning/crash-course/production-ml-systems
 
+https://docs.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines
+
 # Testing/Validation
 
 https://intothedepthsofdataengineering.wordpress.com/2019/07/18/testing-your-machine-learning-ml-pipelines/
