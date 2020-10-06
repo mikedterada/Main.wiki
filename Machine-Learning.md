@@ -23,10 +23,9 @@ A machine learning pipeline generally refers to an automated (or partially autom
 
 Many ML projects tend to be run out of jupyter notebooks or are adhoc experiments. An ML pipeline is an attempt to bring software engineering concepts of code reviews, code deployment, data deployment, data validations, integration tests, alarms, metrics, and rollbacks to our ML models/training.
 
-#### Data
+# Machine Learning Engineering
 
-* Don't skip data validations/tests early on, it's difficult to figure out what's going what by the time you're serving up results to your customer.
-* Understand the impact of dropping rows or adding NaN/zeroes before you do it.
+I see this job as a number of different things coming together. It feels like being a 1/5 data engineer + 3/5 software engineer + 1/5 research scientist. The vast majority of it is software engineering and building a pipeline, but its important to understand the data we're trying to ingest/clean, and the system we're trying to build around the machine learning.
 
 # Best practices
 
@@ -36,8 +35,11 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 * In general, try to do the simplest, fastest thing you possibly can, then iterate on it.
 
 ## Data
+
 * Talk to the data owners and make sure you're using the data in a reasonable way
 * Sanity and spot check your data and make sure it isn't garbage.
+* Don't skip data validations/tests early on, it's difficult to figure out what's going what by the time you're serving up results to your customer.
+* Understand the impact of dropping rows or adding NaN/zeroes before you do it.
 
 # Must read. Read these, and think about them when doing your pipeline designs
 
