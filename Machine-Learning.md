@@ -25,7 +25,7 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 
 #### Data
 
-* Don't skip data validations/tests early on, it's difficult to figure out what's going what by the time it's in your model.
+* Don't skip data validations/tests early on, it's difficult to figure out what's going what by the time you're serving up results to your customer.
 * Understand the impact of dropping rows or adding NaN/zeroes before you do it.
 
 # Best practices
