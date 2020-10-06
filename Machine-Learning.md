@@ -116,6 +116,8 @@ https://research.google/pubs/
 
 # Pipeline examples
 
+https://aws.amazon.com/blogs/machine-learning/build-end-to-end-machine-learning-workflows-with-amazon-sagemaker-and-apache-airflow/
+
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 
 https://github.com/EthicalML/awesome-production-machine-learning
