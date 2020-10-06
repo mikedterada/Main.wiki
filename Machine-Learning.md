@@ -39,9 +39,10 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 * Talk to the data owners and make sure you're using the data in a reasonable way
 * Sanity and spot check your data and make sure it isn't garbage.
 
-# Read these, and think about them when doing your pipeline designs
+# Must read. Read these, and think about them when doing your pipeline designs
 
 * [Google rules of ML](https://developers.google.com/machine-learning/guides/rules-of-ml)
+* [Google ML Test Score](https://ai.google/research/pubs/pub46555)
 * [Google MLOps](https://cloud.google.com/solutions/machine-learning/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)
 * [Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
 
@@ -78,14 +79,6 @@ https://blog.maiot.io/12-factors-of-ml-in-production/
 https://towardsdatascience.com/devops-for-ml-and-other-half-truths-processes-and-tools-for-the-ml-life-cycle-b642ece2d6c0
 
 # Papers
-
-[ML Pipelines MSFT](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf)
-
-https://ai.google/research/pubs/pub46555
-
-https://developers.google.com/machine-learning/rules-of-ml/
-
-https://ai.google/research/pubs/pub43146
 
 https://ai.google/education/responsible-ai-practices
 
