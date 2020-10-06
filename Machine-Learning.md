@@ -55,6 +55,24 @@ https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 
 https://martinfowler.com/articles/cd4ml.html
+* Data + model + code
+* Can we emit more metrics about the training/validation?
+* Different types of testing and quality
+  * Validating data
+  * Validating component integration
+  * Validating model quality
+  * Validating model bias/fairness
+* Different types of models
+  * Multiple models
+  * Shadow models
+  * Competing models
+  * Online learning models
+* Model monitoring/observability
+  * Model inputs
+  * Model interpretability outputs
+  * Model outputs and decisions
+  * User action and rewards
+  * Model fairness
 
 https://news.ycombinator.com/item?id=19712465
 * Test and try to make it take <1 minute
@@ -109,6 +127,14 @@ https://docs.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines
 # Testing/Validation
 
 https://intothedepthsofdataengineering.wordpress.com/2019/07/18/testing-your-machine-learning-ml-pipelines/
+
+Different kinds of tests:
+* Data validation
+* Model performance tests
+* Model validation
+* Unit tests
+* Integration tests
+* Full end to end test suites
 
 # Extra
 
