@@ -85,6 +85,7 @@ https://towardsdatascience.com/devops-for-ml-and-other-half-truths-processes-and
 * [6 lessons learned at Booking.com](https://blog.acolyer.org/2019/10/07/150-successful-machine-learning-models/)
   * Model performance is not the same as business performance
   * Be clear about the problem you're trying to solve
+* [Software Engineering for Machine Learning](https://blog.acolyer.org/2019/07/08/software-engineering-for-machine-learning/)
 
 # Papers
 
