@@ -43,8 +43,12 @@ https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094
 https://martinfowler.com/articles/cd4ml.html
 
 https://news.ycombinator.com/item?id=19712465
+* Test and try to make it take <1 minute
+* Measure accuracy of model in 1 command
+* Testing of models before deployment into production (how?)
 
 https://news.ycombinator.com/item?id=18298645
+* 
 
 https://news.ycombinator.com/item?id=13821217
 
@@ -63,6 +67,16 @@ https://towardsdatascience.com/devops-for-ml-and-other-half-truths-processes-and
 # Papers
 
 [ML Pipelines MSFT](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf)
+
+https://ai.google/research/pubs/pub46555
+
+https://developers.google.com/machine-learning/rules-of-ml/
+
+https://ai.google/research/pubs/pub43146
+
+https://ai.google/education/responsible-ai-practices
+
+https://research.google/pubs/
 
 # Pipeline examples
 
