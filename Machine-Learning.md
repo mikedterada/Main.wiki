@@ -48,6 +48,7 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 # Things to read
 
 https://blogs.oracle.com/bigdata/7-machine-learning-best-practices
+* Assemble the right data, and talk with the people who understand the data the best
 
 https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 
