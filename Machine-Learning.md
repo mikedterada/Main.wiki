@@ -79,7 +79,9 @@ https://blog.maiot.io/12-factors-of-ml-in-production/
 https://towardsdatascience.com/devops-for-ml-and-other-half-truths-processes-and-tools-for-the-ml-life-cycle-b642ece2d6c0
 
 ## Acolyer summaries
-* [Data Validation for Machine Learning](https://blog.acolyer.org/2019/06/05/data-validation-for-machine-learning/)
+* [Data Validation for Machine Learning](https://blog.acolyer.org/2019/06/05/data-validation-for-machine-learning/)\
+  * Validate with a schema
+  * TBD this is a good paper, read the whole thing
 * [6 lessons learned at Booking.com](https://blog.acolyer.org/2019/10/07/150-successful-machine-learning-models/)
   * Model performance is not the same as business performance
   * Be clear about the problem you're trying to solve
