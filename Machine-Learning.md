@@ -1,10 +1,10 @@
 # ML Pipeline
 
-Data Ingestion > Data Cleaning > Data Validations > Model Training > Model Testing > Model Deployment > Model Scoring
+Business Problem > Data Ingestion > Data Cleaning > Data Validations > Model Training > Model Testing > Model Deployment > Model Scoring > Test against business problem
 
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
 
-Conceptually, we can think of the ML pipeline as multiple discrete pipelines.
+Conceptually, I am thinking of an ML pipeline as consisting of multiple discrete pipelines.
 
 Data pipeline
 * Ingests data, cleans data, validates data, serves data to model training pipeline
