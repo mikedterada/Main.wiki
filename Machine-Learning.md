@@ -45,6 +45,7 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 * [Google ML Test Score](https://ai.google/research/pubs/pub46555)
 * [Google MLOps](https://cloud.google.com/solutions/machine-learning/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)
 * [Hidden tech debt Google](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
+* [Data validation for machine learning](https://research.google/pubs/pub47967/)
 
 # Things to read
 
