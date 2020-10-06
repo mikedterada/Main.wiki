@@ -1,8 +1,19 @@
 # ML Pipeline
 
-Data Ingestion > Data Cleaning > Data Validations > Data ready for model > Model Training > Model Testing > Model Deployment > Model Scoring
+Data Ingestion > Data Cleaning > Data Validations > Model Training > Model Testing > Model Deployment > Model Scoring
 
 https://app.diagrams.net/#G11wBrj4EdPwjNcw_r1GpUczatilTYAkRG
+
+Conceptually, we can think of the ML pipeline as multiple discrete pipelines.
+
+Data pipeline
+* Ingests data, cleans data, validates data, serves data to model training pipeline
+
+Model training pipeline
+* Takes the cleaned/validated data and trains the model and serves it to the model scoring pipeline
+
+Model scoring pipeline
+* Uses the trained model to score some output and give results to customers
 
 #### What is a machine learning pipeline?
 
@@ -47,16 +58,17 @@ https://news.ycombinator.com/item?id=19712465
 * Measure accuracy of model in 1 command
 * Testing of models before deployment into production (how?)
 
-https://news.ycombinator.com/item?id=18298645
-* 
-
 https://news.ycombinator.com/item?id=13821217
 
 https://news.ycombinator.com/item?id=21516311
+* Models are structured as python packages, each model inherits a base class
+* base class has define how to train, and how to predict (as well as a few other more specific things)
+* Have a service that centralizes all score requests, finds correct current endpoint for a model, emits score events to kinesis, track health of model endpoints
+* Versioning
 
-https://news.ycombinator.com/item?id=13414776
-
-https://news.ycombinator.com/item?id=22455009
+[Best Practices for ML Engineering from Google](https://news.ycombinator.com/item?id=13414776)
+* do machine learning like the great engineer you are, not like the great machine learning
+expert you aren’t.
 
 https://towardsdatascience.com/rendezvous-architecture-for-data-science-in-production-79c4d48f12b
 
@@ -91,6 +103,10 @@ https://developers.google.com/machine-learning/crash-course/production-ml-system
 # Testing/Validation
 
 https://intothedepthsofdataengineering.wordpress.com/2019/07/18/testing-your-machine-learning-ml-pipelines/
+
+# Extra
+
+* Mechanical turk to create a layer of ground truth labelled data?
 
 # Courses to take
 
