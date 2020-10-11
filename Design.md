@@ -16,7 +16,7 @@ For example, recently I started thinking about how to solve a problem we have wi
 
 ## Start at a high level
 
-Then I start at super high level, and iterate on designs/ideas with boxes and arrows in something like drawio until I have the design more and more granular. I usually look for p0 quick wins, where we can do a super hacky version (hardcode some variables, use a suboptimal approach that can be implemented quickly, etc) to get out a prototype and see if we get results. I'll also start thinking about in a perfect world, given an infinite amount of time, what would this system look like with full automation and document that system as well.
+Then I start at super high level, and iterate on designs/ideas with boxes and arrows in something like drawio until I have the design more and more granular. So it starts at a system design and eventually gets down to the component level.
 
 ## Iterate a bunch of times and write things down so you don't forget
 
