@@ -1,5 +1,7 @@
 This is documenting my workflow while doing a design. It isn't intended to be a "you must do this", but rather, "this is how I do it, hopefully some of this can help you".
 
+This started as a reddit post that I added some additional words to so it's in need of some cleanup, but I wanted to get an initial version of it written down.
+
 ## Identify the problem
 
 I learn more about the problem first by talking with whatever SMEs we have, or by researching online. I document my findings and will discuss it with my team/pm/manager. Usually there is a lot of clarification about requirements here because I don't want to scope/design something different from what is actually desired. I try to be very careful about the [xy problem](https://en.wikipedia.org/wiki/XY_problem) because sometimes people will tell me the solution they've envisioned instead of the actual problem. I'll also review our system designs/look at our code/ask my team questions to make sure I understand what we're currently doing.
