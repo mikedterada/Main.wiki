@@ -1,4 +1,4 @@
-This is documenting my workflow while doing a design. It isn't intended to be a "you must do this", but rather, "this is how I do it, hopefully some of this can help you".
+This is documenting my workflow while doing a system design. It isn't intended to be a "you must do this", but rather, "this is how I do it, hopefully some of this can help you".
 
 ## First, Identify the problem
 
