@@ -10,11 +10,11 @@ Then I review our system designs/look at our code/ask my team questions to make 
 
 ## Research what other people are doing/best practices
 
-Next, I do research. When learning about ML pipelines, I read google's rules of ml and hidden technical debt in machine learning (along with some other papers/best practices) to learn more about what other people were doing. I also spend a bunch of time looking at internal teams designs.
+Next, I do research. For example, when learning about ML pipelines, I read google's rules of ml and hidden technical debt in machine learning (along with some other papers/best practices) to learn more about what other people were doing. I also spend a bunch of time looking at internal teams designs.
 
 ## Start at a high level
 
-Then I start at super high level, and iterate on designs/ideas with boxes and arrows in something like drawio until I have the design more and more granular. So it starts at a system design and eventually gets down to the component level.
+Then I start at super high level, and iterate on designs/ideas with boxes and arrows until I have the design more and more granular. I'll start with a very high level system design and eventually get down to the component level.
 
 ## Iterate a bunch of times and write things down so you don't forget
 
