@@ -149,3 +149,21 @@ Different kinds of tests:
 [Coursera ML](https://www.coursera.org/learn/machine-learning)
 
 [Coursera Deep Learning](https://www.coursera.org/specializations/deep-learning)
+
+# Additional Resources
+
+## Papers
+
+http://www.arxiv-sanity.com/
+
+https://paperswithcode.com/
+
+## Blogs
+
+https://ai.googleblog.com/
+
+## Newsletters
+
+https://jack-clark.net/
+
+https://www.deeplearning.ai/thebatch/
