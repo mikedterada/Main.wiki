@@ -25,7 +25,20 @@ Many ML projects tend to be run out of jupyter notebooks or are adhoc experiment
 
 # Machine Learning Engineering
 
-I see this job as a number of different things coming together. It feels like being a 1/5 data engineer + 3/5 software engineer + 1/5 research scientist. The vast majority of it is software engineering and building a pipeline, but its important to understand the data we're trying to ingest/clean, and the system we're trying to build around the machine learning.
+I see this job as a number of different things coming together. It feels like being a 1/5 data engineer + 3/5 software engineer + 1/5 research scientist. The vast majority of it is software engineering and building a pipeline, but it is important to understand the data we're trying to ingest/clean, and the system we're trying to build around the machine learning.
+
+So the job is similar to normal software engineering:
+
+* Software engineering for your day to day work
+* Business understanding to know if what you're doing makes sense for your customers
+* Learning team stack/language
+
+Then adding on top of that:
+
+* ML understanding to make sense of the ML model/parameters/tuning. Depends on the team/particular week you may need varying levels of this.
+* Math/statistics to make sense of the data/results
+* Understanding the data your business has available and making sure you're using the data in the correct way
+* Presenting the data in a comprehensible way for non technical people and making sure they understand
 
 # Best practices
 
