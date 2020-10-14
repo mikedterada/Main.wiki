@@ -146,6 +146,8 @@ Different kinds of tests:
 
 # Courses to take
 
+[Google Crash Course HN Discussion](https://news.ycombinator.com/item?id=16493489)
+
 [Coursera ML](https://www.coursera.org/learn/machine-learning)
 
 [Coursera Deep Learning](https://www.coursera.org/specializations/deep-learning)
