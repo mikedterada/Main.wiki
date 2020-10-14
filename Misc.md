@@ -48,3 +48,9 @@ Brooks Jr., Frederick P.
 
 How to Win Friends & Influence People
 Carnegie, Dale
+
+# Misc threads
+
+* https://news.ycombinator.com/item?id=12496558
+* https://news.ycombinator.com/item?id=18853966
+* https://news.ycombinator.com/item?id=3996652
