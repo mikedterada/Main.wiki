@@ -31,6 +31,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Knowledge](https://github.com/mikedterada/Main/wiki/Knowledge)
 * [Design](https://github.com/mikedterada/Main/wiki/Design)
 * [Writing](https://github.com/mikedterada/Main/wiki/Writing)
+* [Benchmarking](https://github.com/mikedterada/Main/wiki/Benchmarking)
 
 ### I'm old
 
