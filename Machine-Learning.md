@@ -164,6 +164,10 @@ https://paperswithcode.com/
 
 https://ai.googleblog.com/
 
+## Videos
+
+https://www.reddit.com/r/MachineLearning/comments/jaxr3z/d_looking_for_youtube_channels_that_review_or/
+
 ## Newsletters
 
 https://jack-clark.net/
