@@ -34,3 +34,7 @@
 ## Blogs
 
 * https://randsinrepose.com/archives/category/management/
+
+## Measuring performance
+
+* https://en.wikipedia.org/wiki/Goodhart%27s_law
