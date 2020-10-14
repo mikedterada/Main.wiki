@@ -1,5 +1,7 @@
 https://news.ycombinator.com/item?id=20890682
 
+[Paypal](https://medium.com/paypal-engineering/effective-code-reviews-53d62a203b2f)
+
 https://testing.googleblog.com/2017/06/code-health-too-many-comments-on-your.html
 
 https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews-48aab5282e5e
