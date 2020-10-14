@@ -30,6 +30,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [My yearly comp](https://github.com/mikedterada/Main/wiki/Yearly-pay-raises)
 * [Knowledge](https://github.com/mikedterada/Main/wiki/Knowledge)
 * [Design](https://github.com/mikedterada/Main/wiki/Design)
+* [Writing](https://github.com/mikedterada/Main/wiki/Writing)
 
 ### I'm old
 
