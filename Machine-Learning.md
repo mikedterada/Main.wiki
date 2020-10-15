@@ -186,3 +186,7 @@ https://www.reddit.com/r/MachineLearning/comments/jaxr3z/d_looking_for_youtube_c
 https://jack-clark.net/
 
 https://www.deeplearning.ai/thebatch/
+
+## Misc
+
+Data drift https://docs.microsoft.com/en-us/azure/machine-learning/how-to-monitor-datasets?WT.mc_id=Azure-content-ruyakubu
