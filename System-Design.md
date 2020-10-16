@@ -25,3 +25,4 @@
 * https://github.com/papers-we-love/papers-we-love/blob/master/distributed_systems/README.md
 * https://www.freecodecamp.org/news/how-to-system-design-dda63ed27e26/
 * https://algodaily.com/lessons/a-systems-design-primer-for-new-engineers/what-is-systems-design-in-software-2?view=article
+* https://medium.com/serverless-transformation/what-a-typical-100-serverless-architecture-looks-like-in-aws-40f252cd0ecb
