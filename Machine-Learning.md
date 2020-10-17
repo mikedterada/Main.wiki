@@ -190,3 +190,5 @@ https://www.deeplearning.ai/thebatch/
 ## Misc
 
 Data drift https://docs.microsoft.com/en-us/azure/machine-learning/how-to-monitor-datasets?WT.mc_id=Azure-content-ruyakubu
+
+https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/
