@@ -2,9 +2,9 @@ https://news.ycombinator.com/item?id=20890682
 
 https://news.ycombinator.com/item?id=19328016
 
-[Paypal](https://medium.com/paypal-engineering/effective-code-reviews-53d62a203b2f)
+https://medium.com/paypal-engineering/effective-code-reviews-53d62a203b2f
 
-[Redhat, review code you don't really like](https://developers.redhat.com/blog/2019/07/08/10-tips-for-reviewing-code-you-dont-like/)
+https://developers.redhat.com/blog/2019/07/08/10-tips-for-reviewing-code-you-dont-like/
 
 https://testing.googleblog.com/2017/06/code-health-too-many-comments-on-your.html
 
