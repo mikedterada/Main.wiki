@@ -12,8 +12,6 @@ https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews
 
 https://www.ibm.com/developerworks/rational/library/11-proven-practices-for-peer-review/
 
-https://kevin.burke.dev/kevin/the-best-ways-to-find-bugs-in-your-code/
-
 Read your code review over before submitting it. Make changes then rebase. I'll often find small things to fix. Sometimes I'll find large things to fix.
 Make the change as small as possible while still having it make sense/be testable.
 If there are multiple teams involved, have your team review it before sending it to your partner team.
