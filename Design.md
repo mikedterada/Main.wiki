@@ -34,6 +34,10 @@ I'll come up with a few different solutions (some good, some off the wall bad) w
 
 Once I came upon a pretty simple solution for 1 use case, I think about how to generalize it for multiple use cases. I also spend some time here thinking about what kind of complexity and cost the genericness will add to our system.
 
+## Make sure your dependencies can support your use case
+
+If you're going to have a million tps, you need to make sure everything you're building upon can support it. Typically we verify this with a gameday or load test, but you also want to research before you start building.
+
 ## Start breaking it down into tasks
 
 Then I clean up my diagrams a bit and think of how to implement a p0, and how that solution could be built over the next 2-3 months. This is an important step because when I'm actually thinking through what's required, sometimes I'll identify "oh shit this isn't going to work" problems.
