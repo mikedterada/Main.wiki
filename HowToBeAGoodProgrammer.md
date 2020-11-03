@@ -24,7 +24,7 @@ I’ve had a number of people send me a chime to ask clarifications on my wikis,
 Writing things down also makes your life easier in the future, when you’re trying to come up with a promo doc and show impact. If you get the impact around when the project launches, then you can get your PM/manager to pull the numbers. If you try to get this information 6 months after the fact, no one will help you, because they’ve moved on to the next big thing.
 This is needed for your work summary for promos and for the OLRs. Having this information readily available helps your manager to help you.
 
-##Meetings
+## Meetings
 
 Have an agenda. This is really important for those meetings where you're wondering why you're there and 100% of the people are typing on their laptop not paying attention.
 After a meeting, send out meeting notes with summary/highlights/unanswered questions/action items. Some people also include a note on who attended the meeting.
@@ -47,15 +47,17 @@ We make a lot of side deals to get things done. Be the person who people trust t
 Don't commit to things you aren't in a position to commit to. eg if something takes a day, you can likely safely commit to that if that's how you get something done by another team. If it's going to take a week or more, you need to talk with your manager first.
 Don’t over-commit: Good ownership isn’t saying yes to everything. You have sprint deliverables. Do those. We usually have some flex in our schedules to take on a little bit of work, but we almost never can take on random full extra tasks.
 If something gets added to the sprint board, something else has to come off. Work with your manager to make sure this actually happens.
-##Set boundaries
+
+## Set boundaries
 
 There are more things to do than you have time for. Accept it. Prioritize the things that must be done.
 Your sprint deliverables need to be prioritized over a side refactor that would be nice to do but isn’t critical/writing a random doc for new hires.
 Work 8-9 hours a day and not more.
 This is easier said than done, I know. But if you try to work 60 hours a week + weekends constantly, you’ll burn out and replacing you is difficult. We want you to succeed and last a while here.
 That said... crunch time is crunch time. Do what you have to do. But when you’re out of crunch time, work 40 hours a week.
-##Don't take it personally
+
+## Don't take it personally
 
 You are not your code. It's really hard to disassociate yourself from things when you get a particularly long code review where it seems like you can't do anything right (and I've had more than a few of those), but try.
-At Amazon, we disagree rather vigorously and expect you to defend your ideas. Your peers aren't challenging you to make you feel bad, they're challenging your ideas to make sure you've thought of everything and have come up with a solid design that can withstand criticism and you can back things up with data.
+We disagree rather vigorously and expect you to defend your ideas. Your peers aren't challenging you to make you feel bad, they're challenging your ideas to make sure you've thought of everything and have come up with a solid design that can withstand criticism and you can back things up with data.
 Keep in mind that when we ask you something, that doesn't mean immediately change things. We want to make sure you've thought of something, but it might be actually be a good idea. We want you to understand *why* it's not a good idea.
