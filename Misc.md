@@ -14,6 +14,11 @@ We should forget about small efficiencies, say about 97% of the time: premature 
 
 https://en.wikiquote.org/wiki/Donald_Knuth
 
+# Stuff to watch
+
+Randy Pausch Last Lecture
+https://www.youtube.com/watch?v=ji5_MqicxSo&ab_channel=CarnegieMellonUniversity
+
 # Reading list
 
 Project Management for the Unofficial Project Manager
