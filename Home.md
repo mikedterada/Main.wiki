@@ -33,6 +33,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Writing](https://github.com/mikedterada/Main/wiki/Writing)
 * [How To Be A Good Programmer](https://github.com/mikedterada/Main/wiki/HowToBeAGoodProgrammer)
 * [Benchmarking](https://github.com/mikedterada/Main/wiki/Benchmarking)
+* [Technical Debt](https://github.com/mikedterada/Main/wiki/TechnicalDebt)
 
 ### I'm old
 
