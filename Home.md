@@ -1,4 +1,4 @@
-<div class="header">
+<div class="header" background = #FFFFFF>
   <h1>Header</h1>
   <p>Header test</p>
 </div>
