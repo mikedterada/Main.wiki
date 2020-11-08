@@ -1,7 +1,20 @@
-<div class="header" background-color: #FFFFFF>
-  <h1>Header</h1>
-  <p>Header test</p>
-</div>
+
+{{html}}
+<nav class="navbar navbar-inverse" style="border:0;">
+    <div class="container-fluid">
+        <ul class="nav navbar-nav">
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/bin/view/Mtterada_personal_page/Launch_Plan_V2/">Launch Plan</a></li>
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/index.php/Mtterada_personal_page/Project_Template/Home">Project template</a></li>
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/bin/view/Mtterada_personal_page/DesignBestPractice/">Design Best Practice</a></li>
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/bin/view/Mtterada_personal_page/CodeReviewBestPractice/">Code Reviews</a></li>
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/index.php/Mtterada_personal_page/Brain_Dump">Brain Dump</a></li>
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/bin/view/Mtterada_personal_page/Machine_Learning/">Machine Learning</a></li>
+            <li><a style="color: #FFFFFF !important;" href="https://w.amazon.com/bin/view/Mtterada_personal_page/OperationalBestPractice/">Operational</a></li>
+        </ul>
+    </div>
+</nav>
+
+{{/html}}
 
 Welcome! This is where I have my ramblings and store collected information.
 
