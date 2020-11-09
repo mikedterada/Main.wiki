@@ -64,3 +64,7 @@ That said... crunch time is crunch time. Do what you have to do. But when you’
 * You are not your code. It's really hard to disassociate yourself from things when you get a particularly long code review where it seems like you can't do anything right (and I've had more than a few of those), but try.
 * We disagree rather vigorously and expect you to defend your ideas. Your peers aren't challenging you to make you feel bad, they're challenging your ideas to make sure you've thought of everything and have come up with a solid design that can withstand criticism and you can back things up with data.
 * Keep in mind that when we ask you something, that doesn't mean immediately change things. We want to make sure you've thought of something, but it might be actually be a good idea. We want you to understand *why* it's not a good idea.
+
+## How to be a programmer
+
+* https://github.com/braydie/HowToBeAProgrammer/tree/master/en
