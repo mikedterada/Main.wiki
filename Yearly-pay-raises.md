@@ -1,5 +1,5 @@
 | Date | Type | Salary | Percent | Total Comp Target | Total Comp Actual |
-|-|-|-|-|-|
+|-|-|-|-|-|-|
 |04/01/2020 |Focal Review |$144,000.00 |6.746| ~209k | ~240k
 |04/01/2019 |Focal Review |$134,900.00 |2.523| ~200k | ~240k
 |04/01/2018 |Focal Review |$131,580.00|7.412| ~190k | ~280k
