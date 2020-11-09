@@ -20,3 +20,4 @@ Don't hide technical debt and just never allocate time to it. Devs will begin pa
 * [HN discussion](https://news.ycombinator.com/item?id=25008587)
 * [Technical debt metaphor](https://wiki.c2.com/?WardExplainsDebtMetaphor)
 * [Technical debt - Fowler](https://martinfowler.com/bliki/TechnicalDebt.html)
+* [3 types of technical debt](https://hackernoon.com/there-are-3-main-types-of-technical-debt-heres-how-to-manage-them-4a3328a4c50c)
