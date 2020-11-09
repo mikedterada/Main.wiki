@@ -26,6 +26,6 @@ Create dashboards so you can see your metrics and alarms. Also, management tends
 
 * Read and print out the overall architecture diagram
 * Read and document basic how to use the service
-* Look at your important metrics
-* Alarms
-* Dashboards
+* Look at/create your important metrics
+* Look at/create Alarms
+* Look at/create Dashboards
