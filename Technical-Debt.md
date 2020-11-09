@@ -25,6 +25,7 @@ Don't hide technical debt and just never allocate time to it. Devs will begin pa
 ## Links
 
 * [HN discussion - 2015](https://news.ycombinator.com/item?id=9963994)
+* [HN discussion - 2017](https://news.ycombinator.com/item?id=14112738)
 * [HN discussion - 2019](https://news.ycombinator.com/item?id=19971924)
 * [HN discussion - 2020](https://news.ycombinator.com/item?id=25008587)
 * [Technical debt metaphor](https://wiki.c2.com/?WardExplainsDebtMetaphor)
