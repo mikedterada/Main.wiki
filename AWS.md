@@ -1,5 +1,13 @@
 # Best Practices
 
+TODO
+
+## Summary
+
+Configuration as code (cloud formation) whenever possible
+
+Focus on the big services route53, apigateway, ec2/lambda, ddb/s3, sns/sqs, iam for most projects.
+
 ## DynamoDb
 
 * https://servicefull.cloud/blog/dynamodb-single-table-design-lessons/
