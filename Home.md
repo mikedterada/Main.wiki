@@ -33,9 +33,9 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Writing](https://github.com/mikedterada/Main/wiki/Writing)
 * [How To Be A Good Programmer](https://github.com/mikedterada/Main/wiki/HowToBeAGoodProgrammer)
 * [Benchmarking](https://github.com/mikedterada/Main/wiki/Benchmarking)
-* [Technical Debt](https://github.com/mikedterada/Main/wiki/TechnicalDebt)
-* [How to ramp up quickly](https://github.com/mikedterada/Main/wiki/HowToRampUpQuickly)
-* [Sane Software Engineering](https://github.com/mikedterada/Main/wiki/SaneSoftwareEngineering)
+* [Technical Debt](https://github.com/mikedterada/Main/wiki/Technical-Debt)
+* [How to ramp up quickly](https://github.com/mikedterada/Main/wiki/How-To-Ramp-Up-Quickly)
+* [Sane Software Engineering](https://github.com/mikedterada/Main/wiki/Sane-Software-Engineering)
 
 ### I'm old
 
