@@ -34,6 +34,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [How To Be A Good Programmer](https://github.com/mikedterada/Main/wiki/HowToBeAGoodProgrammer)
 * [Benchmarking](https://github.com/mikedterada/Main/wiki/Benchmarking)
 * [Technical Debt](https://github.com/mikedterada/Main/wiki/TechnicalDebt)
+* [How to ramp up quickly](https://github.com/mikedterada/Main/wiki/HowToRampUpQuickly)
 
 ### I'm old
 
@@ -44,7 +45,3 @@ Welcome! This is where I have my ramblings and store collected information.
 
 * [Buying a house](https://github.com/mikedterada/Main/wiki/Buying-a-house)
 * [House stuff](https://github.com/mikedterada/Main/wiki/House-stuff)
-
-### Misc
-
-* [Options trading](https://github.com/mikedterada/Main/wiki/Options)
