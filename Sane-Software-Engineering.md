@@ -1,20 +1,20 @@
 ## Requirements
 
-* Documentation
+* Documentation for what is the product
 * Clear product backlog with prioritization
 * Bug tracker
-* OE bucket
+* OE bucket that OE tasks go into (addressing technical debt, improving the system) and points are actually allocated to OE
 * Clear owner of product/service/system
 
 ## Design
 
-* Design
-* Design Reviews
+* Design - Should actually be done
+* Design Reviews - Should be done at the team level, bringing in some adult supervision/adjacent teams as required
 * System architecture plan/vision to keep service level designs coherent
 
 ## Code
 
-* Documentation
+* Documentation - Code is self documenting for the question of "what". Code is not self documenting for the question of "why".
 * Unit tests
 * Linter
 * Code reviews
