@@ -3,7 +3,14 @@
 How to address technical debt and prevent it from making your system come to a grinding halt
 
 ## What is technical debt?
-TODO
+
+Technical debt is junk that builds up in the process of writing software, either through intentional choices (we need to get our mvp launched), accidental choices (a design that fails to scale), or by general entropy (code that has been around 10 years and is just an entangled mess.
+
+The way I look at it is like woodworking. The process of wood working requires a lot of maintenance. Some things are like sawdust which has to get cleaned up every so often. Now... if that saw dust isn't cleaned up, it isn't the end of the world and you can still do wood working. But if you never clean, you'll ruin any clear coat you try to make and your machinery will get more and more difficult to use as you stand in a few inches of saw dust that is a huge fire hazard.
+
+In addition to saw dust, the tools and machinery also need to be fixed as time goes by, because edges dull, teeth get chipped, and machinery needs oil. Nothing "wrong" has happened on the part of the woodworker, this is just work that has to be done.
+
+I see software engineering technical debt as being very similar. Day to day coding just results in a lot of "stuff" that needs to get cleaned up. If you let it accumulate, it takes a huge amount of time to address. If you pay it down a little bit at a time, it's a lot more manageable.
 
 ## Be proactive and task responsibility for addressing technical debt
 
