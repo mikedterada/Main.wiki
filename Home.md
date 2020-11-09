@@ -35,6 +35,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Benchmarking](https://github.com/mikedterada/Main/wiki/Benchmarking)
 * [Technical Debt](https://github.com/mikedterada/Main/wiki/TechnicalDebt)
 * [How to ramp up quickly](https://github.com/mikedterada/Main/wiki/HowToRampUpQuickly)
+* [Sane Software Engineering](https://github.com/mikedterada/Main/wiki/SaneSoftwareEngineering)
 
 ### I'm old
 
