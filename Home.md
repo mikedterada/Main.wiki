@@ -23,11 +23,9 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Reading list](https://github.com/mikedterada/Main/wiki/Reading-list)
 * [Writing good code](https://github.com/mikedterada/Main/wiki/Writing-good-code)
 * [Latency](https://github.com/mikedterada/Main/wiki/Latency)
-* [Misc](https://github.com/mikedterada/Main/wiki/Misc)
 * [Code reviews](https://github.com/mikedterada/Main/wiki/Code-Reviews)
 * [AWS Best Practices](https://github.com/mikedterada/Main/wiki/AWS)
 * [Team Building](https://github.com/mikedterada/Main/wiki/Team-building)
-* [My yearly comp](https://github.com/mikedterada/Main/wiki/Yearly-pay-raises)
 * [Knowledge](https://github.com/mikedterada/Main/wiki/Knowledge)
 * [Design](https://github.com/mikedterada/Main/wiki/Design)
 * [Writing](https://github.com/mikedterada/Main/wiki/Writing)
@@ -46,3 +44,8 @@ Welcome! This is where I have my ramblings and store collected information.
 
 * [Buying a house](https://github.com/mikedterada/Main/wiki/Buying-a-house)
 * [House stuff](https://github.com/mikedterada/Main/wiki/House-stuff)
+
+#### Misc
+
+* [Misc](https://github.com/mikedterada/Main/wiki/Misc)
+* [My yearly comp](https://github.com/mikedterada/Main/wiki/Yearly-pay-raises)
