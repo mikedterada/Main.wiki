@@ -93,6 +93,15 @@ I don't know what to code! Here are some possible options:
 * Build an alexa skill that does a thing. Make it talk to your lights and crap.
 * Make a thing off of https://www.reddit.com/r/RequestABot/
 
+# I want to prep before getting that job
+
+* Create a RESTful api that takes in some input and saves to ddb. Use apigateway to lambda which saves to ddb.
+* Create a RESTful api that can retrieve that payload. Use apigateway to lambda which gets from ddb.
+* Wire it up all up with cloudformation
+* Create alarms/monitors with cloudwatch
+* Learn how to debug using cloudwatch insights
+* Create a cloudwatch canary that polls your api once a day
+
 # Must see tech talks
 
 * https://www.ybrikman.com/writing/2014/05/29/must-see-tech-talks-for-every-programmer/
