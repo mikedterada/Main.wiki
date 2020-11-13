@@ -1,12 +1,3 @@
-## I want to prep before getting that job
-
-* Create a RESTful api that takes in some input and saves to ddb. Use apigateway to lambda which saves to ddb.
-* Create a RESTful api that can retrieve that payload. Use apigateway to lambda which gets from ddb.
-* Wire it up all up with cloudformation
-* Create alarms/monitors with cloudwatch
-* Learn how to debug using cloudwatch insights
-* Create a cloudwatch canary that polls your api once a day
-
 ## Meetings
 
 * Write topics of discussions down, particularly action items or questions you didn't know answers to
