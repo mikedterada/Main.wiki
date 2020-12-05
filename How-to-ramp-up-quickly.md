@@ -14,10 +14,6 @@ Read all of the runbooks/how tos that your team has. For everything that doesn't
 
 Look at your important metrics and get a sense of what the team considers important, and where your errors are. If there isn't a dashboard/metric page? Add metrics everywhere. Who uses your system? Are most of these apis unused? Do you have massive traffic? This helps you to prioritize things improvements/fixes/etc.
 
-## Learn about the business
-
-Look at the key business metrics so you can see how the business is doing. If you aren't profitable, spending a lot of time on infrastructure and integration tests is likely not going to be a priority. Understand that you need to be flexible as the business changes. A scrappy startup is different from an established business where failure will literally break the internet.
-
 ## Alarms
 
 Pay attention to your alarms. What alarms are there? Does it make sense given the architecture/metrics? Do these alarms actually exist? If no, add alarms everywhere. What is breaking? Are your apis failing all the time? Do you have 4xx/5xx all over? Track that shit.
