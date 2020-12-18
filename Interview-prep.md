@@ -376,3 +376,4 @@ Heap
 * https://www.reddit.com/r/cscareerquestions/comments/e9zgok/my_experience_and_things_i_learned_along_the_way/
 * https://engineerseekingfire.com/how-to-prepare-for-software-engineering-interviews/
 * https://www.reddit.com/r/cscareerquestions/comments/kevojw/fastest_way_to_learn_data_structures_and/
+* https://docs.google.com/document/d/1PMoL1xJ9xa6ywQQ8HCc1oxLf2TUCiCaKaatlKYv6RZw
