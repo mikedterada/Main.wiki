@@ -1,5 +1,13 @@
 # InterviewPrep
 
+## Solving problems
+
+1. What kind of problem is this? (graph, linked list, dp, etc)
+1. What kind of solutions do I know of to solve problems like this?
+1. Implement my best attempt at a solution
+1. Look at some other solutions then go back to my solution and refine it
+1. In a few weeks, return to the problem and resolve it
+
 ## Veterans specifically
 
 PPT version: https://docs.google.com/presentation/d/1wzfPgPAGU0nYbmuxnMr1rcKCddiOJg8gt9labrdd9UA/edit?usp=sharing
