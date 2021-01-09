@@ -59,3 +59,7 @@ Carnegie, Dale
 * https://news.ycombinator.com/item?id=12496558
 * https://news.ycombinator.com/item?id=18853966
 * https://news.ycombinator.com/item?id=3996652
+
+# Ship of Theseus
+
+* https://en.wikipedia.org/wiki/Ship_of_Theseus
