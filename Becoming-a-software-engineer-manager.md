@@ -38,3 +38,7 @@
 ## Measuring performance
 
 * https://en.wikipedia.org/wiki/Goodhart%27s_law
+
+## What is a manager's job
+
+* https://larahogan.me/blog/team-leader-venn-diagram/
