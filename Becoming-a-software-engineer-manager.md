@@ -42,3 +42,8 @@
 ## What is a manager's job
 
 * https://larahogan.me/blog/team-leader-venn-diagram/
+
+
+## Glue work
+
+* https://noidea.dog/glue
