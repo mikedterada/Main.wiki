@@ -1,0 +1,1 @@
+https://www.reddit.com/r/ExperiencedDevs/comments/kx378g/resourcelibrary_for_tech_white_papers/
