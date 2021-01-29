@@ -12,6 +12,8 @@
 
 PPT version: https://docs.google.com/presentation/d/1wzfPgPAGU0nYbmuxnMr1rcKCddiOJg8gt9labrdd9UA/edit?usp=sharing
 
+Linkedin premium for veterans: https://socialimpact.linkedin.com/programs/veterans/premiumform
+
 ## Videos
 
 * [CS Dojo](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
