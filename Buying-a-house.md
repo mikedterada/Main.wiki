@@ -123,6 +123,11 @@
 * Can your couches actually fit in the doorway?
 * Can you fit a dining room table with chairs?
 
+## Basement
+
+* Is the basement and only the basement newly painted, or does it smell musty? (There may be water issues)
+* Is there enough headroom for you?
+
 ## Outdoors
 
 * Scope the water main to see if roots have infiltrated. Every 30-40 years those pipes need to be replaced.
@@ -133,6 +138,7 @@
 * Are there power lines near you and does that bother you?
 * How is your cell phone reception?
 * Are the other yards sloped into your yard? (You'll have drainage issues)
+* Does the driveway angle away from the house? If no, you'll have drainage issues
 * Check the property lines, does everything look correct for fence locations?
 * Where is your mailbox?
 * If you're on a corner, keep in mind that you need to have low hedges/no fence because of sight lines for people turning.
