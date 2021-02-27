@@ -1,5 +1,10 @@
 # HouseStuff
 
+## Do this
+* Set up a recurring calendar event in gmail for things. I have a first of the month, 11 am event, recurring event to change the furnace and vacuum filter.
+* I have a yearly event on august 30th to have the roof and chimney cleaned
+* I have a yearly july 1st event to drain the hot water heater
+
 ## Handyman
 
 * [How to fix a sticking door](https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be)
