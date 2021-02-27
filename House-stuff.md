@@ -2,7 +2,7 @@
 
 ## Do this
 * Set up a recurring calendar event in gmail for important house things. I have a first of the month, 11 am event, recurring event to change the furnace and vacuum filter.
-* I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection
+* I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection, firewood delivery
 * I have a yearly july 1st saturday event to drain the hot water heater
 
 ## Handyman
