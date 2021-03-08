@@ -6,7 +6,7 @@
   * I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection, firewood delivery
   * I have a yearly july 1st saturday event to drain the hot water heater
   * Bonus, put peoples birthdays/important holidays so you don't forget!
-* Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001414-Combination-Permanent/dp/B000PQY1I6) on a side door.
+* Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
 
 ## Handyman
 
