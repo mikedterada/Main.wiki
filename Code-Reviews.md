@@ -1,8 +1,12 @@
 ## Code reviews
 
-Can I read and understand your code?
+The only real questions I ask myself:
 
-Can I modify your code in the future?
+1. Does it work
+1. Can I read it
+1. Can I maintain this
+
+(and maybe are there enough unit tests)
 
 ## Other
 
