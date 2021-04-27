@@ -36,3 +36,19 @@
 
 * [Electronic waste](https://ecology.wa.gov/Waste-Toxics/Reducing-recycling-waste/Electronics): 14917 NE 20th, Bellevue WA 98007
 * [Oil/Fire extinguishers](https://kingcounty.gov/depts/dnrp/solid-waste/facilities/transfer/factoria-transfer.aspx): 13800 SE 32nd St, Bellevue, WA 98005
+
+## Dirt Delivery
+
+* https://www.smallerdeliveries.com/ Used for topsoil and mulch, no issues
+
+## Roof/gutter cleaning
+
+* https://simplejoys.info/ 240 bucks, good price and did the work
+
+## House painting
+
+* https://certapro.com/eastside/ 5400 for house. Caulking was not the best, but the paint was overall good.
+
+## Furnace Inspection
+
+* https://www.overlakeheating.com/contact-us/ Have used them before for inspection, no issue
