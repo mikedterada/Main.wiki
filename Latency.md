@@ -17,3 +17,5 @@ https://kinsta.com/learn/page-speed/ https://support.google.com/partners/answer/
 https://developer.akamai.com/blog/2015/09/01/mobile-web-performance-monitoring-conversion-rate http://radar.oreilly.com/2009/06/bing-and-google-agree-slow-pag.html
 
 https://scholar.google.com/scholar?q=related:TNsPqJ5WQT4J:scholar.google.com/&scioq=chi+hci+papers+web+performance&hl=en&as_sdt=0,48&as_vis=1
+
+https://youtu.be/LT1UFZSbcxE?t=778 Mayer: users leave the page when more results are but are slower.
