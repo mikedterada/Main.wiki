@@ -52,3 +52,11 @@
 ## Furnace Inspection
 
 * https://www.overlakeheating.com/contact-us/ Have used them before for inspection, no issue
+
+## Electrical
+
+* https://customelectricalseattle.com/ replaced box and added an outlet, reasonable prices.
+
+## Dumpster rental
+
+* https://www.junkproswa.com/ 300 for the dumpster, 140 per ton
