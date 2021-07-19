@@ -14,7 +14,19 @@ Culture of quality
 
 Deadlines can be given by leadership, but how long each thing will take should be estimated by devs. If leadership wants to provide a deadline, they can also provide additional headcount.
 
-# After writing the code
+# While writing code
+
+Linter
+
+Formatter
+
+Code analysis tools
+
+Boy scout rule - leave the code better than you found it
+
+Keep functions small and reusable, but be careful here. DRY is often misused. YAGNI (You ain't gonna need it) and [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))
+
+# After writing code
 
 Code review or peer programming
 
