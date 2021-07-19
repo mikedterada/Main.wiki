@@ -12,7 +12,9 @@ Unit tests (at least sanity)
 
 Culture of quality
 
-Deadlines can be given by leadership, but how long each thing will take should be estimated by devs. If leadership wants to provide a deadline, they can also provide additional headcount.
+Deadlines can be given by leadership, but how long each thing will take should be estimated by devs. If leadership wants to provide a deadline, they can also provide additional headcount or accept a hit to scope/quality.
+
+Your team can sacrifices testing and quality for new features but you will pay the price at some point. If you plan to stay, make plans to pay it down. If you're launching a product, getting that promo then leaving, then shovel as much shit in as you can then leave before people realize how terrible your design and code actually was.
 
 # While writing code
 
