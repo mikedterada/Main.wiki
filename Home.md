@@ -50,3 +50,4 @@ Welcome! This is where I have my ramblings and store collected information.
 
 * [Misc](https://github.com/mikedterada/Main/wiki/Misc)
 * [My yearly comp](https://github.com/mikedterada/Main/wiki/Yearly-pay-raises)
+* [Random](https://github.com/mikedterada/Main/wiki/Random)
