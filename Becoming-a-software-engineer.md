@@ -128,3 +128,10 @@ I don't know what to code! Here are some possible options:
 * https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
 * https://monicalent.com/blog/2019/06/03/absolute-truths-unlearned-as-junior-developer/
 
+# Returnships
+
+* https://www.pathforward.org/
+* https://www.reachire.com/
+* https://www.facebook.com/careers/facebook-life/return-to-work?q=return
+* https://www.microsoft.com/en-us/leap/
+* https://www.amazon.jobs/en/landing_pages/returnships
