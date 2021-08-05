@@ -78,3 +78,7 @@
 ## Air purifiers
 
 * Coway airmega
+
+## Grill
+
+* https://www.recteq.com/RT-700-Wood-Pellet-Grill
