@@ -24,17 +24,17 @@
 
 * Where is the water cutoff? Where is the water main cutoff? Do you have a cutoff key?
 * Where is the gas cutoff? Do you have a gas key?
-* Do you have know where the electric box is and how to cut off power?
+* Do you have know the electric box is and how to cut off power?
 * Poison control number - (800) 222-1222
 * Digging: 811 or http://www.callbeforeyoudig.org/
 
 ## Bellevue
-* Curb cuts (insert link)
 * [Accessory Structures](https://bellevuewa.gov/city-government/departments/development/zoning-and-land-use/zoning-requirements/accessory-structures)
 * Asphalt or concrete driveway?
 
 ### Dispose of waste
 
+* [Batteries, styrofoam, etc](https://www.republicservices.com/municipality/bellevue-wa)
 * [Electronic waste](https://ecology.wa.gov/Waste-Toxics/Reducing-recycling-waste/Electronics): 14917 NE 20th, Bellevue WA 98007
 * [Oil/Fire extinguishers](https://kingcounty.gov/depts/dnrp/solid-waste/facilities/transfer/factoria-transfer.aspx): 13800 SE 32nd St, Bellevue, WA 98005
 
