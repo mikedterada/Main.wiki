@@ -60,3 +60,19 @@
 ## Dumpster rental
 
 * https://www.junkproswa.com/ 300 for the dumpster, 140 per ton
+
+## Deck Installation
+
+* Trex: livingspacenw.com 39k for my deck
+
+## Doorbell/camera
+
+* Ring camera front door, ring with solar panel above garage
+
+## Air conditioning
+
+* Window unit, use plywood to close up gaps. HIGHLY recommended.
+
+## Air purifiers
+
+* Coway airmega
