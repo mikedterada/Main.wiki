@@ -82,3 +82,7 @@
 ## Grill
 
 * https://www.recteq.com/RT-700-Wood-Pellet-Grill
+
+## Air Quality
+
+* https://www.purpleair.com/map?opt=1/mAQI/a10/cC0&select=94341#12.73/47.64079/-122.12501
