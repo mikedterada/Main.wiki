@@ -26,6 +26,7 @@
 * Where is the gas cutoff? Do you have a gas key?
 * Do you have know where the electric box is and how to cut off power?
 * Poison control number - (800) 222-1222
+* Digging: 811 or http://www.callbeforeyoudig.org/
 
 ## Bellevue
 * Curb cuts (insert link)
