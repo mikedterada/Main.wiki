@@ -3,7 +3,7 @@
 ## Do this
 * Set up a recurring calendar event in gmail for important house things.
   * I have a first of the month, 11 am event, recurring event to change the furnace and vacuum filter.
-  * I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection, firewood delivery
+  * I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection
   * I have a yearly july 1st saturday event to drain the hot water heater
   * Bonus, put peoples birthdays/important holidays so you don't forget!
 * Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
@@ -49,6 +49,7 @@
 ## House painting
 
 * https://certapro.com/eastside/ 5400 for house. Caulking was not the best, but the paint was overall good.
+  * Paint color 2021: Sherman Williams Superpaint acrylic latex flat SW 7036 Accessible beige, sherman williams superpaint acrylic atex satin extra white
 
 ## Furnace Inspection
 
