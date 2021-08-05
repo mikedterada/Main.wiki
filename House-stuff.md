@@ -48,7 +48,7 @@
 
 ## House painting
 
-* https://certapro.com/eastside/ 5400 for house. Caulking was not the best, but the paint was overall good.
+* https://certapro.com/eastside/ 5400 for house. Caulking was not the best, but the paint was overall good. Go around the house and sand/fill in holes as required. They will power wash but it'll miss stuff.
   * Paint color 2021: Sherman Williams Superpaint acrylic latex flat SW 7036 Accessible beige, sherman williams superpaint acrylic atex satin extra white
 
 ## Furnace Inspection
