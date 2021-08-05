@@ -22,15 +22,18 @@
 
 ## General
 
-* Where is the water cutoff? Where is the water main cutoff? Do you have a cutoff key?
-* Where is the gas cutoff? Do you have a gas key?
+* Where is your home water cutoff? Where is the water main cutoff? Do you have a cutoff key?
+* Where is your home gas cutoff? Do you have a gas key?
 * Do you have know the electric box is and how to cut off power?
 * Poison control number - (800) 222-1222
 * Digging: 811 or http://www.callbeforeyoudig.org/
+* Do you have a first aid kit and basic knowledge of things? Do you know the heimlich?
 
-## Bellevue
+## Bellevue City Stuff
+
 * [Accessory Structures](https://bellevuewa.gov/city-government/departments/development/zoning-and-land-use/zoning-requirements/accessory-structures)
 * Asphalt or concrete driveway?
+* [CCW](https://bellevuewa.gov/city-government/departments/police/police-services/concealed-pistol-license)
 
 ### Dispose of waste
 
