@@ -89,3 +89,7 @@
 ## Air Quality
 
 * https://www.purpleair.com/map?opt=1/mAQI/a10/cC0&select=94341#12.73/47.64079/-122.12501
+
+## Landscaping
+
+* Recommended by trex guy https://reynoldslandscape.com/~jzsetlan/about/what-we-do
