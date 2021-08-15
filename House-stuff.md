@@ -1,25 +1,5 @@
 # House Stuff
 
-## Do this
-* Set up a recurring calendar event in gmail for important house things.
-  * I have a first of the month, 11 am event, recurring event to change the furnace and vacuum filter.
-  * I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection
-  * I have a yearly july 1st saturday event to drain the hot water heater
-  * Bonus, put peoples birthdays/important holidays so you don't forget!
-* Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
-
-## Handyman
-
-* [How to fix a sticking door](https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be)
-* Handyman links https://www.reddit.com/r/HomeImprovement/comments/bwc78u/amazing_handyman_youtube_resource/
-* https://www.reddit.com/r/HomeImprovement/comments/1xeyuf/home_improvement_faq_my_first_toolbox/
-* https://www.reddit.com/r/HomeImprovement/wiki/maintenance
-* https://blog.feedspot.com/diy_youtube_channels/
-* [Hang a shelf](https://www.youtube.com/watch?v=UeXETC6inVo)
-* [Fix a running toilet](https://www.youtube.com/watch?v=MOKn9j6cmZ4)
-* [Fix a leaky faucet](https://www.youtube.com/watch?v=zMH61Yabdj0)
-* [Sharpen a lawnmower blade once a year at least](https://www.youtube.com/watch?v=qFusHPPmOFo)
-
 ## General
 
 * Where is your home water cutoff? Where is the water main cutoff? Do you have a cutoff key?
@@ -28,6 +8,7 @@
 * Poison control number - (800) 222-1222
 * Digging: 811 or http://www.callbeforeyoudig.org/
 * Do you have a first aid kit and basic knowledge of things? Do you know the heimlich?
+* [Burn Ban](https://kingcounty.gov/depts/local-services/permits/fire-safety/burn-bans-fireworks.aspx)
 
 ## Bellevue City Stuff
 
@@ -94,3 +75,23 @@
 ## Landscaping
 
 * Recommended by trex guy https://reynoldslandscape.com/~jzsetlan/about/what-we-do
+
+## Do this
+* Set up a recurring calendar event in gmail for important house things.
+  * I have a first of the month, 11 am event, recurring event to change the furnace and vacuum filter.
+  * I have a yearly event on august 4th saturday to schedule the roof, chimney cleaning, furnace inspection
+  * I have a yearly july 1st saturday event to drain the hot water heater
+  * Bonus, put peoples birthdays/important holidays so you don't forget!
+* Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
+
+## Handyman
+
+* [How to fix a sticking door](https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be)
+* Handyman links https://www.reddit.com/r/HomeImprovement/comments/bwc78u/amazing_handyman_youtube_resource/
+* https://www.reddit.com/r/HomeImprovement/comments/1xeyuf/home_improvement_faq_my_first_toolbox/
+* https://www.reddit.com/r/HomeImprovement/wiki/maintenance
+* https://blog.feedspot.com/diy_youtube_channels/
+* [Hang a shelf](https://www.youtube.com/watch?v=UeXETC6inVo)
+* [Fix a running toilet](https://www.youtube.com/watch?v=MOKn9j6cmZ4)
+* [Fix a leaky faucet](https://www.youtube.com/watch?v=zMH61Yabdj0)
+* [Sharpen a lawnmower blade once a year at least](https://www.youtube.com/watch?v=qFusHPPmOFo)
