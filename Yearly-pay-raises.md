@@ -9,3 +9,5 @@
 |04/01/2016|Focal Review|$94,500.00|3.279| ~122k | ~122k | Exceeds
 |04/01/2015|Focal Review|$91,500.00|1.667 | ~119k | ~119k | Achieves
 |08/04/2014|Rehire|$90,000.00|25.000 | ~117k | ~117k | NA
+
+Amazon comp ranges: https://archive.is/fiBXO
