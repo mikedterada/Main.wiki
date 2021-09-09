@@ -20,7 +20,7 @@
 
 # The Actual House
 
-* Does it have septic? (This can cost money to remove)
+* Does it have septic? (This can cost money to remove/clean, be aware that you won't be on county sewer lines)
 * Does it have oil tanks? (Environmental costs + removal)
 * Check drainage around the house
 * Any odors?
@@ -41,6 +41,9 @@
 
 * See the school quality at https://www.greatschools.org
 * How far are you from the store/restaurants/highway?
+* Are you in a flood zone?
+* Are you surrounded by trees and there is a fire risk?
+* Are you at the bottom of a hill and water will pool at your house?
 
 ## Garage
 
@@ -156,6 +159,11 @@
 
 * If the house is near a school, can you hear kids during the day? Is that ok?
 * Are you on the main bus or pickup route for kids? Will they walk through your yard?
+
+## Internet/Tv
+
+* Does your home get cable service? Will you have high speed internet or will you like an animal like vlad?
+* Can you get starlink or directtv or are you surrounded by trees/outside of service areas?
 
 # Special considerations
 
