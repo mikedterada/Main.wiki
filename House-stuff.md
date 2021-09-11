@@ -6,7 +6,7 @@
 * Where is your home gas cutoff? Do you have a gas key?
 * Do you have know the electric box is and how to cut off power?
 * Poison control number - (800) 222-1222
-* Digging: 811 or http://www.callbeforeyoudig.org/
+* Digging: 811 or https://digsafewa.com/ or http://www.callbeforeyoudig.org/
 * Do you have a first aid kit and basic knowledge of things? Do you know the heimlich?
 * [Burn Ban](https://kingcounty.gov/depts/local-services/permits/fire-safety/burn-bans-fireworks.aspx)
 
