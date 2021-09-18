@@ -84,6 +84,10 @@
   * Bonus, put peoples birthdays/important holidays so you don't forget!
 * Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
 
+## Floor mats for gym
+
+https://www.americanfloormats.com/fit-lock-rubber-tiles/
+
 ## Handyman
 
 * [How to fix a sticking door](https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be)
