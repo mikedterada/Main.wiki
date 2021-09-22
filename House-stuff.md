@@ -88,18 +88,6 @@
 
 https://www.americanfloormats.com/fit-lock-rubber-tiles/
 
-Garage Total
-
-4 corner
-30 Border
-56 center
-
-Already have:
-4 corner 2 border
-
-Need
-28 border 56 center
-
 ## Handyman
 
 * [How to fix a sticking door](https://www.youtube.com/watch?v=AzRqVgkjZaY&feature=youtu.be)
