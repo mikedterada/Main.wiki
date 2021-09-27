@@ -41,6 +41,4 @@ https://testing.googleblog.com/2017/06/code-health-too-many-comments-on-your.htm
 
 https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews-48aab5282e5e
 
-https://www.ibm.com/developerworks/rational/library/11-proven-practices-for-peer-review/
-
 https://medium.com/pinterest-engineering/how-to-review-code-as-a-junior-developer-10ffb7846958
