@@ -86,7 +86,7 @@
 
 ## Gym
 
-## Rack
+### Rack
 
 https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0
 
