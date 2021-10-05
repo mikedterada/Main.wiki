@@ -84,7 +84,13 @@
   * Bonus, put peoples birthdays/important holidays so you don't forget!
 * Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
 
-## Floor mats for gym
+## Gym
+
+## Rack
+
+https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0
+
+### Floor mats
 
 https://www.americanfloormats.com/fit-lock-rubber-tiles/
 
