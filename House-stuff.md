@@ -90,6 +90,8 @@
 
 https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0
 
+https://www.tworepcave.com/3006/power-rack-attachments-compatibility-master-list/#3%C3%973_Tubing_1%E2%80%B3_Pegs
+
 ### Floor mats
 
 https://www.americanfloormats.com/fit-lock-rubber-tiles/
