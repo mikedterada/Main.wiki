@@ -19,6 +19,7 @@ Welcome! This is where I have my ramblings and store collected information.
 
 * [New hires](https://github.com/mikedterada/Main/wiki/New-Hires)
 * [Average day as a software engineer](https://github.com/mikedterada/Main/wiki/Average-day)
+* [Communication](https://github.com/mikedterada/Main/wiki/Communication)
 * [Continuing education](https://github.com/mikedterada/Main/wiki/Continuing-education)
 * [Reading list](https://github.com/mikedterada/Main/wiki/Reading-list)
 * [Writing good code](https://github.com/mikedterada/Main/wiki/Writing-good-code)
