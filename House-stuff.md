@@ -38,11 +38,13 @@
 
 ## Furnace Inspection
 
-* https://www.overlakeheating.com/contact-us/ Have used them before for inspection, no issue
+* https://www.overlakeheating.com/contact-us/ 
+  * Have used them before for inspection, no issue
+  * Had them replace a fan or something, no issue, price seemed fair
 
 ## Electrical
 
-* https://customelectricalseattle.com/ replaced box and added an outlet, reasonable prices.
+* https://customelectricalseattle.com/ replaced box and added an outlet, reasonable prices and got inspections done
 
 ## Dumpster rental
 
@@ -51,6 +53,7 @@
 ## Deck Installation
 
 * Trex: livingspacenw.com 39k for my deck
+  * Additional 5.4k for under deck roofing
 
 ## Doorbell/camera
 
