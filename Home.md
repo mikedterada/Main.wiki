@@ -46,6 +46,7 @@ Welcome! This is where I have my ramblings and store collected information.
 
 * [Buying a house](https://github.com/mikedterada/Main/wiki/Buying-a-house)
 * [House stuff](https://github.com/mikedterada/Main/wiki/House-stuff)
+* [Home Gym](https://github.com/mikedterada/Main/wiki/Home-Gym)
 
 #### Misc
 
