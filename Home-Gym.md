@@ -1,3 +1,5 @@
+Most of this purchased in late 2021/early 2022
+
 ## Rack
 
 https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0
@@ -21,6 +23,8 @@ I don't recommend these because screwing the weights on/off is annoying as hell 
 ## Bar
 
 https://www.roguefitness.com/rogue-45lb-ohio-power-bar-stainless
+
+Knurling is good but not too painful. Helps it to stick to my back. I have the stainless/stainless.
 
 ## GHD
 
