@@ -13,6 +13,11 @@ This lasted a long time until I decided to be fancy. I'm not sure I'd recommend 
 ## Dumbbells
 
 https://www.roguefitness.com/rogue-3-tier-dumbbell-rack
+
+Rack is solid, but for 25-55 lbs, one of the rubber bumpers needs to be removed or the weights will just slide off the rack which seems not great.
+
+The stagger of the 3 tiers is super helpful for getting weights out because you can pull up then out instead of the slightly more awkward pull of the non staggered dumbbell racks.
+
 https://www.roguefitness.com/rogue-dumbbells
 
 Previous Dumbbells (not pictured)
