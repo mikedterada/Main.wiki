@@ -89,15 +89,18 @@
 
 ## Gym
 
-### Rack
+https://github.com/mikedterada/Main/wiki/Home-Gym
 
-https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0
+## Best Buys
 
-https://www.tworepcave.com/3006/power-rack-attachments-compatibility-master-list/#3%C3%973_Tubing_1%E2%80%B3_Pegs
-
-### Floor mats
-
-https://www.americanfloormats.com/fit-lock-rubber-tiles/
+1. Garage gym
+1. Robot vacuum, it runs daily on a timer
+1. heated bidet seat (toto)
+1. trex deck since I suck at maintenance
+1. pellet smoker/grill is like using a stove in terms of ease of use so in the spring/summer I'll use it almost literally every day
+1. air purifiers for when there's smoke
+1. window unit air conditioner
+1. Aerogarden for herbs/green onions
 
 ## Handyman
 
