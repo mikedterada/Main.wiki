@@ -93,13 +93,13 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 
 ## Best Buys
 
-1. Garage gym
-1. Robot vacuum, it runs daily on a timer
+1. Garage gym (mostly rogue stuff)
+1. Robot vacuum, it runs daily on a timer (neato d6)
 1. heated bidet seat (toto)
 1. trex deck since I suck at maintenance
-1. pellet smoker/grill is like using a stove in terms of ease of use so in the spring/summer I'll use it almost literally every day
-1. air purifiers for when there's smoke
-1. window unit air conditioner
+1. pellet smoker/grill is like using a stove in terms of ease of use so in the spring/summer I'll use it almost literally every day (recteq)
+1. air purifiers for when there's smoke (honeywell and coway)
+1. window unit air conditioner (lg)
 1. Aerogarden for herbs/green onions
 
 ## Handyman
