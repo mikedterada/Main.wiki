@@ -1,3 +1,13 @@
+# AverageDayWorkFromHome
+
+* 9:30 Email/check code reviews
+* 10:15 Standup
+* 10:30-12:00 meetings/misc code reviews
+* 12:00 Treadmill for a mile
+* 12:30 Eat/protein shake
+* 1:00 Work until 5
+* 5:00 Workout
+
 # AverageDay
 
 * 10:00 Get to work
