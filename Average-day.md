@@ -9,3 +9,7 @@
 * 1:00 Work on sprint tasks
 * 6:00 Start to wind down, talk with people, make sure rest of team/qa aren't blocked. Check in with mentees.
 * 7:00 Go home
+
+# Documentary about being a software engineer
+
+https://www.youtube.com/watch?v=y8OnoxKotPQ and https://www.youtube.com/watch?v=_o7qjN3KF8U
