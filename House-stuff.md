@@ -130,3 +130,8 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * Garage opens into the house and is insulated
 * Gas for stove, gas for exterior access
 * Stand alone microwave so that the range hood is actually useful instead of kind of crap
+
+## Projects
+
+* Noise dampening - [rock wool](https://www.lowes.com/search?searchTerm=rock+wool)
+* [Lattice for front to hide packages?](https://www.lowes.com/pd/Freedom-Common-1-in-x-48-in-x-2-ft-Actual-0-3-in-x-47-625-in-x-1-9792-ft-Boardwalk-White-Vinyl-Decorative-Screen-Panel/1000793848)
