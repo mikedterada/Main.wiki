@@ -113,3 +113,20 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * [Fix a running toilet](https://www.youtube.com/watch?v=MOKn9j6cmZ4)
 * [Fix a leaky faucet](https://www.youtube.com/watch?v=zMH61Yabdj0)
 * [Sharpen a lawnmower blade once a year at least](https://www.youtube.com/watch?v=qFusHPPmOFo)
+
+## Things I would change
+
+* Stairwell doesn't have a landing halfway down
+* Stairwell has half stairs that are terrible and unsafe
+* Electrical outlets for bidet toilet
+* Forced air designed for heat pump
+* Noise dampening between rooms
+* Usable cabinets/storage in kitchen
+* Towel closet
+* More exterior outlets
+* Cat 6 runs throughout the house
+* Higher ceilings
+* Front door opens into open space so that it's easier to get large furniture in/out of house
+* Garage opens into the house and is insulated
+* Gas for stove, gas for exterior access
+* Stand alone microwave so that the range hood is actually useful instead of kind of crap
