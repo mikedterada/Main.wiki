@@ -18,6 +18,7 @@ Linkedin premium for veterans: https://socialimpact.linkedin.com/programs/vetera
 
 * [CS Dojo](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
 * [Tushar](https://www.youtube.com/channel/UCZLJf_R2sWyUtXSKiKlyvAw)
+* [Miller](https://www.youtube.com/playlist?list=PLKbpsYOUIkcyXLu6bxNXkchG0aF5XHjBu)
 
 ## Amazon
 
