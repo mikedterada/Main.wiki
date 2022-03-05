@@ -130,6 +130,7 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * Garage opens into the house and is insulated
 * Gas for stove, gas for exterior access
 * Stand alone microwave so that the range hood is actually useful instead of kind of crap
+* Water for a reverse osmosis unit or a plumbed coffee machine
 
 ## Projects
 
