@@ -65,3 +65,12 @@ https://smile.amazon.com/gp/product/B005W0PTOU I bought this 8 years ago and it'
 https://smile.amazon.com/gp/product/B00855V4TS This has held up really well for sparse use (spring/summer I'll work out for 30 minutes 2-3 times a week)
 
 https://smile.amazon.com/gp/product/B007AOBP26 This works well but has an absolutely huge footprint.
+
+## Lighting
+
+1. LED Lights: https://www.amazon.com/gp/product/B07DNPL2VC
+
+## Garage Door
+
+1. Insulation: https://www.amazon.com/gp/product/B008OPLHVE
+1. Weather strip: https://www.lowes.com/pd/DURA-LIFT-9-ft-x-3-11-32-in-Black-Rubber-Garage-Weatherstrip/1001432696
