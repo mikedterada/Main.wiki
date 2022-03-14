@@ -68,9 +68,9 @@ https://smile.amazon.com/gp/product/B007AOBP26 This works well but has an absolu
 
 ## Lighting
 
-1. LED Lights: https://www.amazon.com/gp/product/B07DNPL2VC
+1. LED Lights: https://smile.amazon.com/gp/product/B07DNPL2VC
 
 ## Garage Door
 
-1. Insulation: https://www.amazon.com/gp/product/B008OPLHVE
+1. Insulation: https://smile.amazon.com/gp/product/B008OPLHVE
 1. Weather strip: https://www.lowes.com/pd/DURA-LIFT-9-ft-x-3-11-32-in-Black-Rubber-Garage-Weatherstrip/1001432696
