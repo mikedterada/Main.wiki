@@ -1,2 +1,3 @@
-To dream the impossible dream
-https://www.youtube.com/watch?v=fjCIWpfVdsk&t=65s&ab_channel=LutherVandrossVEVO
+Software upgrade that deletes $HOME https://github.com/Dropsource/monarch/issues/38
+
+NPM package deletes russian files https://www.bleepingcomputer.com/news/security/big-sabotage-famous-npm-package-deletes-files-to-protest-ukraine-war/
