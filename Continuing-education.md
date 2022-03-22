@@ -7,3 +7,5 @@
 
 * [Good talks](https://news.ycombinator.com/item?id=18217762)
 * [Good talks part II](https://news.ycombinator.com/item?id=16838460)
+
+* [Failing successfully/learning how coes work](https://www.youtube.com/watch?v=yQiRli2ZPxU)
