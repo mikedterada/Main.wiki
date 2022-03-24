@@ -18,3 +18,5 @@
 
 1. https://youtu.be/Z8KcCU-p8QA
 1. Rich Hickey https://www.youtube.com/watch?v=YR5WdGrpoug&list=PLZdCLR02grLrEwKaZv-5QbUzK0zGKOOcr
+1. John Ousterhout - A Philosophy of Software Design https://www.youtube.com/watch?v=bmSAYlu0NcY
+1. Defcon elevator hacking https://www.youtube.com/watch?v=oHf1vD5_b5I
