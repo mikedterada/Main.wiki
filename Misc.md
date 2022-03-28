@@ -63,3 +63,7 @@ Carnegie, Dale
 # Ship of Theseus
 
 * https://en.wikipedia.org/wiki/Ship_of_Theseus
+
+# Don't send packets larger that 9001 bytes
+
+https://medium.com/seek-blog/beware-of-transit-gateways-bearing-large-packets-77702c4c1b20
