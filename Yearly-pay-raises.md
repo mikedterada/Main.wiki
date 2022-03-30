@@ -1,9 +1,10 @@
 | Date | Type | Salary | Percent | Total Comp Target | Total Comp Actual | Rating
 |-|-|-|-|-|-|-|
-|04/01/2021 |Focal Review |$147,000.00 |2.2| ~205k | ~240k | Achieves
-|04/01/2020 |Focal Review |$144,000.00 |6.746| ~209k | ~240k | NA
-|04/01/2019 |Focal Review |$134,900.00 |2.523| ~200k | ~240k | NA
-|04/01/2018 |Focal Review |$131,580.00|7.412| ~190k | ~280k | NA
+|04/01/2022|Focal Review|?|?|?|?|Meets high bar/Role Model
+|04/01/2021|Focal Review|$147,000.00|2.2| ~205k | ~240k | Achieves
+|04/01/2020|Focal Review|$144,000.00|6.746| ~209k | ~240k | NA
+|04/01/2019|Focal Review|$134,900.00|2.523| ~200k | ~240k | NA
+|04/01/2018|Focal Review|$131,580.00|7.412| ~190k | ~280k | NA
 |04/01/2017|Focal Review|$122,500.00|12.721| ~190k | ~230k | NA
 |10/01/2016|Position Change for Individual|$108,675.00 | 15.000 | 130k | NA
 |04/01/2016|Focal Review|$94,500.00|3.279| ~122k | ~122k | Exceeds
