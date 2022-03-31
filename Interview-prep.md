@@ -36,6 +36,7 @@ Linkedin premium for veterans: https://socialimpact.linkedin.com/programs/vetera
 * https://www.leetcode.com
 * https://www.hackerrank.com/
 * https://www.geeksforgeeks.org/
+* [List to practice](https://www.reddit.com/r/cscareerquestions/comments/ts79lu/grind_75_vs_sean_prashad_list_which_ones_better/)
 
 ## Githubs
 
