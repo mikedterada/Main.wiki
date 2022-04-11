@@ -10,11 +10,9 @@ Source control
 
 Unit tests (at least sanity)
 
-Culture of quality
+What are changes are you making? Write them out and think about how your changes will work in the system. Does it make sense?
 
-Deadlines can be given by leadership, but how long each thing will take should be estimated by devs. If leadership wants to provide a deadline, they can also provide additional headcount or accept a hit to scope/quality.
-
-Your team can sacrifices testing and quality for new features but you will pay the price at some point. If you plan to stay, make plans to pay it down. If you're launching a product, getting that promo then leaving, then shovel as much shit in as you can then leave before people realize how terrible your design and code actually was.
+Don't just start coding shit
 
 # While writing code
 
@@ -52,11 +50,17 @@ Dashboard
 
 Access to additional metrics
 
-Queriable data
+Queryable data
 
 # Basic guidelines
 
 Your hack is going to become a permenant part of the code.
+
+# Culture of quality
+
+Deadlines can be given by leadership, but how long each thing will take should be estimated by devs. If leadership wants to provide a deadline, they can also provide additional headcount or accept a hit to scope/quality.
+
+Your team can sacrifices testing and quality for new features but you will pay the price at some point. If you plan to stay, make plans to pay it down. If you're launching a product, getting that promo then leaving, then shovel as much shit in as you can then leave before people realize how terrible your design and code actually was.
 
 # Best practice resources
 
