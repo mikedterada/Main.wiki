@@ -2,12 +2,13 @@
 
 # Have looked at and are useful
 
+* This one first https://github.com/donnemartin/system-design-primer
 * https://github.com/shashank88/system_design/blob/master/README.md
-* https://github.com/donnemartin/system-design-primer
 * http://highscalability.com/
 * https://news.ycombinator.com/item?id=22011743
 * https://github.com/madd86/awesome-system-design
 * https://aws.amazon.com/solutions/reference-architectures - This is aws technology heavy, but the basic concepts are there.
+* https://news.ycombinator.com/item?id=30986893
 
 ## Videos
 * System Design https://www.youtube.com/channel/UC9vLsnF6QPYuH51njmIooCQ
