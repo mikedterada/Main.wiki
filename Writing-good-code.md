@@ -6,9 +6,7 @@ Have the requirements been finalized?
 
 Has a design been done?
 
-Source control
-
-Unit tests (at least sanity)
+Unit tests (at least sanity tests)
 
 What are changes are you making? Write them out and think about how your changes will work in the system. Does it make sense?
 
@@ -24,7 +22,7 @@ Code analysis tools
 
 Boy scout rule - leave the code better than you found it
 
-Keep functions small and reusable, but be careful here. DRY is often misused. YAGNI (You ain't gonna need it) and [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))
+Keep functions small and reusable, but be careful here. DRY is often misused. YAGNI (You ain't gonna need it) and [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)) are important concepts. Don't over generify your code because you'll start coupling things together that shouldn't be joined together.
 
 # After writing code
 
