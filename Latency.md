@@ -4,6 +4,8 @@ Latency is not just the speed it takes to do something. There is quantifiable da
 
 # Resources
 
+https://perspectives.mvdirona.com/2009/10/the-cost-of-latency/
+
 https://www.nytimes.com/2012/03/01/technology/impatient-web-users-flee-slow-loading-sites.html?pagewanted=all&_r=2& "2 second rule", "2 second rule is outdated and it should be faster"
 
 https://kinsta.com/learn/page-speed/
