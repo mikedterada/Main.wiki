@@ -19,15 +19,17 @@
 |TT|80
 |YOY TT| 100
 
+To calculate Band Penetration:
+
+```Band penetration = (TCT - low) / (high - low)```
+
 
 2022 TCT:
-
-TCT = base + 2023 stock * 3012 * 1.15 = 166000 + 29 * 3014 * 1.15 = 266514
-
-Band penetration = (TCT - low) / (high - low)
 
 2022 Salary Band for L5:
 
 252000 to 325000
+
+TCT = base + 2023 stock * 3012 * 1.15 = 166000 + 29 * 3014 * 1.15 = 266514
 
 (266514 - 252000) / (325000 - 252000) = 20% = HV2
