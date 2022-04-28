@@ -1,10 +1,13 @@
-Date: Effective Date of new comp
-Type: What type of comp change this is
-Salary: What salary as listed on sheet is
-Percent: What percent increase of salary is listed on comp sheet
-Total Comp Target: The TCT from the previous comp sheet
-Total Comp Actual: What my W2 shows
-Actual Rating: Calculated rating based on band penetration, new for 2022
+## Key for Table
+* Date: Effective Date of new comp
+* Type: What type of comp change this is
+* Salary: What salary as listed on sheet is
+* Percent: What percent increase of salary is listed on comp sheet
+* Total Comp Target: The TCT from the previous comp sheet
+* Total Comp Actual: What my W2 shows
+* Actual Rating: Calculated rating based on band penetration, new for 2022
+
+## Comp Table
 
 | Date | Type | Salary | Percent | Total Comp Target | Total Comp Actual | Rating | Actual Rating
 |-|-|-|-|-|-|-|-|
@@ -19,6 +22,8 @@ Actual Rating: Calculated rating based on band penetration, new for 2022
 |04/01/2015|Focal Review|$91,500.00|1.667 | ~119k | ~119k | Achieves| ?
 |08/04/2014|Rehire|$90,000.00|25.000 | ~117k | ~117k | NA| NA
 
+## Band Penetration Table
+
 | Rating | Band Penetration
 |-|-|
 |HV1|0
@@ -27,12 +32,12 @@ Actual Rating: Calculated rating based on band penetration, new for 2022
 |TT|80
 |YOY TT| 100
 
-To calculate Band Penetration:
+## To calculate Band Penetration:
 
 ```Band penetration = (TCT - low) / (high - low)```
 
 
-2022 TCT:
+## 2022 TCT
 
 2022 Salary Band for L5:
 
