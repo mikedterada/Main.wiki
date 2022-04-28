@@ -3,7 +3,7 @@
 * Type: What type of comp change this is
 * Salary: What salary as listed on sheet is
 * Percent: What percent increase of salary is listed on comp sheet
-* Total Comp Target: The TCT from the previous comp sheet
+* Total Comp Target: The TCT from the previous comp sheet. TCT = base + next year stock * stock price listed on sheet * 1.15
 * Total Comp Actual: What my W2 shows
 * Actual Rating: Calculated rating based on band penetration, new for 2022
 
