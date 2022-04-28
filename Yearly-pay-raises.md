@@ -1,3 +1,11 @@
+Date: Effective Date of new comp
+Type: What type of comp change this is
+Salary: What salary as listed on sheet is
+Percent: What percent increase of salary is listed on comp sheet
+Total Comp Target: The TCT from the previous comp sheet
+Total Comp Actual: What my W2 shows
+Actual Rating: Calculated rating based on band penetration, new for 2022
+
 | Date | Type | Salary | Percent | Total Comp Target | Total Comp Actual | Rating | Actual Rating
 |-|-|-|-|-|-|-|-|
 |04/01/2022|Focal Review|$166,200.00|13|~229k|?|Meets high bar/Role Model|HV2
