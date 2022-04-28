@@ -11,7 +11,12 @@
 |04/01/2015|Focal Review|$91,500.00|1.667 | ~119k | ~119k | Achieves| ?
 |08/04/2014|Rehire|$90,000.00|25.000 | ~117k | ~117k | NA| NA
 
-Amazon comp ranges Aug 2021: https://archive.is/fiBXO
+|Rating|Band Penetration
+|HV1|0
+|HV2|20
+|HV3|50
+|TT|80
+|YOY TT| 100
 
 
 2022 TCT:
