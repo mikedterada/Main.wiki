@@ -12,6 +12,12 @@ How to be a good programmer/How to be a good software engineer
 There are so many times people ask questions and I’m glad they asked it but I didn’t even know that I wanted to know the answer to that question.
 * Asking questions doesn’t mean that you’re dumb!
 * Asking questions means that you’re paying attention enough to be able to try and clarify things.
+* https://jvns.ca/blog/good-questions/
+
+## Answer questions
+
+* Assume good intent and try to be genuinely helpful even if someone is asking you something that's written down. Perhaps the way you wrote something isn't clear, or maybe they just missed it while reading.
+* https://jvns.ca/blog/answer-questions-well/
 
 ## Write it down
 
