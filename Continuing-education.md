@@ -13,6 +13,11 @@
 
 * [Failing successfully/learning how coes work](https://www.youtube.com/watch?v=yQiRli2ZPxU)
 
+## Debriefing after failures (Correction of errors COE)
+
+* https://aws.amazon.com/blogs/mt/why-you-should-develop-a-correction-of-error-coe/
+* https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf
+
 
 ## Unsorted
 
