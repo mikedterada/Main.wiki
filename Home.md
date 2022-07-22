@@ -38,6 +38,7 @@ Welcome! This is where I have my ramblings and store collected information.
 * [Sane Software Engineering](https://github.com/mikedterada/Main/wiki/Sane-Software-Engineering)
 * [Papers](https://github.com/mikedterada/Main/wiki/Papers)
 * [Multi tenant systems](https://github.com/mikedterada/Main/wiki/Multi-tenant)
+* [Debugging](https://github.com/mikedterada/Main/wiki/Debugging)
 
 ### I'm old
 
