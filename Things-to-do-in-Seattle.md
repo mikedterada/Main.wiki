@@ -13,6 +13,7 @@
 
 * [MOHAI](https://mohai.org/) : Museum of something. The wooden boat museum is next door to it but I know nothing about it.
 * [Seattle Art Museum](http://www.seattleartmuseum.org/) : Fancy people
+* Museum of popular culture
 
 ## Sushi
 
