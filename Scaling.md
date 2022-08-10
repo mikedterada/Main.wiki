@@ -6,10 +6,10 @@
 
 Background information:
 
-AWS lambda that has a hard runtime cap of 15 minutes.
-Service call 2 takes 400 millisecond.
+1. AWS lambda that has a hard runtime cap of 15 minutes.
+1. Service call 2 takes 400 millisecond.
 
-The lambda would retrieve a list of items, then call another service for each of those items then write the result to ddb.
+We created a design which had a lambda that would retrieve a list of items, then call another service for each of those items then write the result to ddb.
 
 This wasn't an optimal design because with >2250 items in the list, the lambda would time out, and if there were errors in the lambda, we would attempt to retry every call.
 
