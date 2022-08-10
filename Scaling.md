@@ -1,5 +1,7 @@
 # Code
 
+TODO: The one where we called s3 index for every item
+
 # Design
 
 ![](https://github.com/mikedterada/Main/blob/master/Images/System.drawio.png)
