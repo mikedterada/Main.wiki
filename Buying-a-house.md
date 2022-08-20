@@ -17,17 +17,18 @@
 * Are there sidewalks? Do you walk for exercise and are there places to walk nearby? Is it really steep and you aren't going to want to walk up/down the hill? Are there parks nearby?
 * Is there transit (bus/light rail) nearby for work?
 * View county information https://gismaps.kingcounty.gov/parcelviewer2/
+* View public notices https://kingcounty.gov/depts/local-services/permits/public-notices.aspx, is your property changing in any substantial way?
 
 # The Actual House
 
 * Does it have septic? (This can cost money to remove/clean, be aware that you won't be on county sewer lines)
 * Does it have oil tanks? (Environmental costs + removal)
-* Check drainage around the house
+* Check drainage around the house, if you are at the bottom of a hill and water will run into your home, is landscaping graded away from the house
 * Any odors?
 * Visit at multiple times of the day if possible
 * How close are the trees to the house? Are the roots damaging the foundation?
 * How maintained is the house?
-* Central air? Forced air? Heat pump? Air conditioning? Fireplace?
+* Central air? Forced air? Heat pump? Air conditioning? Fireplace? It is in the 90s in the PNW and stays in the 80s at night sometimes. You'll want some kind of air conditioning.
 * Do you have gas for heat/cooking?
 * Hardwood floors vs carpet
 * Landscaping? Trees?
