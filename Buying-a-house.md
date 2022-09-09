@@ -72,6 +72,7 @@
 * Picture the bedrooms with a bed + dresser + other stuff in it, not just what the room is staged with. Is it big enough?
 * Can you get furniture in/out?
 * Are the doorways wide enough (do you have anyone with disabilities or an elderly person who needs a wheelchair that needs to fit through a doorway?)
+* Are there hollow vs solid doors? This matters for sound damping. This isn't a deal breaker, don't skip a house because it has hollow core doors! But, just understand there is an extra expense when you replace all of the doors.
 
 ## Kitchen
 
