@@ -14,6 +14,7 @@
 * Trains/schools/highways nearby?
 * Is this house on the main corridor for traffic?
 * Will kids walk past your house to get to/from school?
+* Are you near a school? You'll hear the kids at recess, band practice, football games, and deal with people parking in your neighborhood.
 * Are there sidewalks? Do you walk for exercise and are there places to walk nearby? Is it really steep and you aren't going to want to walk up/down the hill? Are there parks nearby?
 * Is there transit (bus/light rail) nearby for work?
 * View county information https://gismaps.kingcounty.gov/parcelviewer2/
