@@ -52,7 +52,7 @@
 
 ## Deck Installation
 
-* Trex: livingspacenw.com 39k for my deck
+* Trex: https://outdoorlivingspacesnw.com/ 39k for my deck
   * Additional 5.4k for under deck roofing
 
 ## Doorbell/camera
