@@ -67,3 +67,9 @@ Carnegie, Dale
 # Don't send packets larger that 9001 bytes
 
 https://medium.com/seek-blog/beware-of-transit-gateways-bearing-large-packets-77702c4c1b20
+
+# Old hawaii maps
+
+https://guides.library.manoa.hawaii.edu/maps/hawaii
+
+Print tiff to canvas https://www.openprints.com/MakeCustomCanvasPrints
