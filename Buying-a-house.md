@@ -41,7 +41,7 @@
 
 ## Location
 
-* See the school quality at https://www.greatschools.org
+* See the school quality at https://www.niche.com or https://www.greatschools.org. Greatschools heavily weights towards diversity so that's a better site if that's your priority. Niche is better if academics and safety are your priority
 * How far are you from the store/restaurants/highway?
 * Are you in a flood zone?
 * Are you surrounded by trees and there is a fire risk?
