@@ -131,6 +131,19 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * Gas for stove, gas for exterior access
 * Stand alone microwave so that the range hood is actually useful instead of kind of crap
 * Water for a reverse osmosis unit or a plumbed coffee machine
+* Outdoor electrical for lights
+* Outdoor electrical for grill
+* Heat pump or whole home AC
+* Electric car charger
+* Light for the front of house
+* Place for growing plants
+* Sauna?
+* Walk in closets
+* Large shower. Tub is kind of meh.
+* Pot light fixtures
+* Rockwool between rooms
+* Doubled up drywall?
+* Place for batteries over the winter
 
 ## Projects
 
