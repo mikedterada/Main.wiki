@@ -27,21 +27,22 @@
 * Check drainage around the house, if you are at the bottom of a hill and water will run into your home, is landscaping graded away from the house
 * Any odors?
 * Visit at multiple times of the day if possible
-* How close are the trees to the house? Are the roots damaging the foundation?
+* How close are the trees to the house? Are the roots damaging the foundation? Are the roots damaging the water/sewer pipes? Do you need to get the sewer scoped? Is this house built in the 60s? Pipes in the seattle area for houses built in the 60s will need to be replaced already if they haven't been recently.
 * How maintained is the house?
 * Central air? Forced air? Heat pump? Air conditioning? Fireplace? It is in the 90s in the PNW and stays in the 80s at night sometimes. You'll want some kind of air conditioning.
 * Do you have gas for heat/cooking?
 * Hardwood floors vs carpet
-* Landscaping? Trees?
+* Landscaping? Trees? If you remove trees that block the sun to the house, be aware that the house may become a lot warmer. If you remove trees near the house, be aware that you may get flooding in your basement.
 ** There should be white curb marks for where your water is, are there trees between that and the house?
 
 ## Is a view important to you?
 
 * Views can sell houses, is it important to you?
+* Are there other lots/houses that can build up and obscure the view?
 
 ## Location
 
-* See the school quality at https://www.niche.com or https://www.greatschools.org. Greatschools heavily weights towards diversity so that's a better site if that's your priority. Niche is better if academics and safety are your priority
+* See the school quality at https://www.niche.com or https://www.greatschools.org. Greatschools heavily weights towards diversity so that's a better site if that's your priority. Niche.com is better if academics and safety are your priority
 * How far are you from the store/restaurants/highway?
 * Are you in a flood zone?
 * Are you surrounded by trees and there is a fire risk?
@@ -53,6 +54,7 @@
 * What is the condition of the concrete?
 * Number of cars
 * Are you going to park inside or use the garage as a workshop? Do your neighbors park outside?
+* Is the garage finished and is that important to you? This shouldn't be a deal breaker, but be aware that it will cost you money.
 
 ## Entryway
 
@@ -92,6 +94,10 @@
 * Do you want a shelf over your washer/dryer?
 * Does the drier vent outside?
 * Is the vent rotting the siding?
+
+## Attic
+
+* I know nothing about this, but hopefully your inspector does.
 
 ## Heating
 
