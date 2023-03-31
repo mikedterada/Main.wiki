@@ -14,7 +14,10 @@
 
 * [Accessory Structures](https://bellevuewa.gov/city-government/departments/development/zoning-and-land-use/zoning-requirements/accessory-structures)
 * Asphalt or concrete driveway?
+* [Site plan](http://www.mysiteplan.com)
+* [Building permit](https://customer.mybuildingpermit.com/)
 * [CCW](https://bellevuewa.gov/city-government/departments/police/police-services/concealed-pistol-license)
+
 
 ### Dispose of waste
 
