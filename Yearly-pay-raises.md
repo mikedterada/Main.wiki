@@ -11,7 +11,7 @@
 
 | Date | Type | Salary | Percent | Total Comp Target | Total Comp Actual | Rating | Actual Rating
 |-|-|-|-|-|-|-|-|
-|04/01/2023|Focal Review| ? | ? | ? | ? | |Exceeds/Role Model| ?
+|04/01/2023|Focal Review| ? | ? | ? | ? |Exceeds/Role Model| ?
 |04/01/2022|Focal Review|$166,200.00|13|~229k|204|Meets high bar/Role Model|HV2
 |04/01/2021|Focal Review|$147,000.00|2.2| ~205k | ~240k | Achieves| NA
 |04/01/2020|Focal Review|$144,000.00|6.746| ~209k | ~240k | NA| ?
