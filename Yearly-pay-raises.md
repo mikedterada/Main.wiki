@@ -4,7 +4,7 @@
 * Salary: What salary as listed on sheet is
 * Percent: What percent increase of salary is listed on comp sheet
 * Total Comp Target: The TCT from the previous comp sheet. TCT = base + next year stock * stock price listed on sheet * 1.15
-* Total Comp Actual: What my W2 shows
+* Total Comp Actual: What my W2 shows. So I would will in 2022 after filing taxes in 2023.
 * Actual Rating: Calculated rating based on band penetration, new for 2022
 
 ## Comp Table
