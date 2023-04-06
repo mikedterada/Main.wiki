@@ -62,6 +62,7 @@ https://www.businessinsider.com/amazon-annual-performance-review-process-bonus-s
 https://www.businessinsider.com/leaked-document-shows-how-amazon-managers-decide-performance-and-pay-2022-7?op=1#-1
 
 Rating|1|2|3|4|5|6|7
+|-|-|-|-|-|-|-|-|
 |NI|NI|NI|MEET|MEET|EXCEED|EXCEED
 |LE|LE|HV1|HV2|HV3|TT|TT
 4|LE|LE|HV1|HV2|HV3|TT|TT
