@@ -25,6 +25,17 @@
 
 # Everything below here is from blind so possibly not accurate
 
+## Band Table
+
+
+(Seattle 2022/23)
+|-|-|-|
+Level|Low|High
+SDE 2|252000|325000
+SDE 3|340000?|490000?
+
+Pretty sure about SDE 2 since my comp mapped to 20% in 2022 and 80% in 2023 but not sure about SDE 3
+
 ## Rating Table
 
 Rating|1|2|3|4|5|6|7
