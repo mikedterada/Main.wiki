@@ -55,3 +55,16 @@ TCT = base + 2023 stock * 3012 * 1.15 = 166000 + 29 * 3014 * 1.15 = 266514
 10 weeks base + (base * 1%) * tenure in months/12
 
 For me: 166000 / 52 * 10 + 166000 * .01 * 96/12 = ~45k
+
+## Sources
+
+https://www.businessinsider.com/amazon-annual-performance-review-process-bonus-salary-2021-4?op=1
+https://www.businessinsider.com/leaked-document-shows-how-amazon-managers-decide-performance-and-pay-2022-7?op=1#-1
+
+Rating|1|2|3|4|5|6|7
+|NI|NI|NI|MEET|MEET|EXCEED|EXCEED
+|LE|LE|HV1|HV2|HV3|TT|TT
+4|LE|LE|HV1|HV2|HV3|TT|TT
+3|LE|LE|HV1|HV1|HV2|HV3|TT
+2|LE|LE|HV1|HV1|HV1|HV2|HV2|
+1|LE|LE|LE|HV1|HV1|HV1|HV1|
