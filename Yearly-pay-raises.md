@@ -27,13 +27,13 @@
 
 ## Band Table
 
-
 (Seattle 2022/23)
 
 Level|Low|High
 |-|-|-|
+SDE 1|166000|197000
 SDE 2|252000|325000
-SDE 3|340000?|490000?
+SDE 3|348000|481000
 
 Pretty sure about SDE 2 since my comp mapped to 20% in 2022 and 80% in 2023 but not sure about SDE 3
 
@@ -62,6 +62,15 @@ Source: https://www.businessinsider.com/leaked-document-shows-how-amazon-manager
 ## To calculate Band Penetration:
 
 ```Band penetration = (TCT - low) / (high - low)```
+
+Quick band penetration for L5:
+|Rating|Comp
+|-|-|
+|HV1|252000
+|HV2|267000
+|HV3|289000
+|TT|310000
+|yoy TT|325000
 
 ## 2022 TCT
 
