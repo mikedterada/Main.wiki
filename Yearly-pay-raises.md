@@ -63,8 +63,7 @@ https://www.businessinsider.com/leaked-document-shows-how-amazon-managers-decide
 
 Rating|1|2|3|4|5|6|7
 |-|-|-|-|-|-|-|-|
-|NI|NI|NI|MEET|MEET|EXCEED|EXCEED
-|LE|LE|HV1|HV2|HV3|TT|TT
+||NI|NI|NI|MEET|MEET|EXCEED|EXCEED
 4|LE|LE|HV1|HV2|HV3|TT|TT
 3|LE|LE|HV1|HV1|HV2|HV3|TT
 2|LE|LE|HV1|HV1|HV1|HV2|HV2|
