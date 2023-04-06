@@ -25,6 +25,18 @@
 
 # Everything below here is from blind so possibly not accurate
 
+## Rating Table
+
+Rating|1|2|3|4|5|6|7
+|-|-|-|-|-|-|-|-|
+||NI|NI|NI|MEET|MEET|EXCEED|EXCEED
+4|LE|LE|HV1|HV2|HV3|TT|TT
+3|LE|LE|HV1|HV1|HV2|HV3|TT
+2|LE|LE|HV1|HV1|HV1|HV2|HV2|
+1|LE|LE|LE|HV1|HV1|HV1|HV1|
+
+Source: https://www.businessinsider.com/leaked-document-shows-how-amazon-managers-decide-performance-and-pay-2022-7?op=1#-1
+
 ## Band Penetration Table
 
 | Rating | Band Penetration
@@ -38,7 +50,6 @@
 ## To calculate Band Penetration:
 
 ```Band penetration = (TCT - low) / (high - low)```
-
 
 ## 2022 TCT
 
@@ -60,11 +71,3 @@ For me: 166000 / 52 * 10 + 166000 * .01 * 96/12 = ~45k
 
 https://www.businessinsider.com/amazon-annual-performance-review-process-bonus-salary-2021-4?op=1
 https://www.businessinsider.com/leaked-document-shows-how-amazon-managers-decide-performance-and-pay-2022-7?op=1#-1
-
-Rating|1|2|3|4|5|6|7
-|-|-|-|-|-|-|-|-|
-||NI|NI|NI|MEET|MEET|EXCEED|EXCEED
-4|LE|LE|HV1|HV2|HV3|TT|TT
-3|LE|LE|HV1|HV1|HV2|HV3|TT
-2|LE|LE|HV1|HV1|HV1|HV2|HV2|
-1|LE|LE|LE|HV1|HV1|HV1|HV1|
