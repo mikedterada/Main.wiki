@@ -4,7 +4,7 @@
 * Salary: What salary as listed on sheet is
 * Percent: What percent increase of salary is listed on comp sheet
 * Total Comp Target: The TCT from the previous comp sheet. TCT = base + next year stock * stock price listed on sheet * 1.15
-* Total Comp Actual: What my W2 shows. So I would will in 2022 after filing taxes in 2023.
+* Total Comp Actual: What my W2 shows. So I would will get in 2022 after filing taxes in 2023.
 * Actual Rating: Calculated rating based on band penetration, new for 2022
 
 ## Comp Table
@@ -72,9 +72,13 @@ Quick band penetration for L5:
 |TT|310000
 |yoy TT|325000
 
-## 2022 TCT
+## 2024 TCT (Calculated in 2023)
 
-2022 Salary Band for L5:
+(310000 - 252000) / (325000-252000) = ~79% = TT
+
+## 2023 TCT (Calculated in 2022)
+
+2022/34 Salary Band for L5:
 
 252000 to 325000
 
