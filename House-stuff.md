@@ -48,6 +48,8 @@
 
 * https://customelectricalseattle.com/ replaced box and added an outlet, reasonable prices and got inspections done
 
+Had electrical charger installed. ~1400 for labor and install (charger not included) in an unfinished garage, no routing through walls though.
+
 ## Dumpster rental
 
 * https://www.junkproswa.com/ 300 for the dumpster, 140 per ton
@@ -79,7 +81,7 @@
 
 ## Landscaping
 
-* Recommended by trex guy https://reynoldslandscape.com/~jzsetlan/about/what-we-do
+* Recommended by trex guy https://reynoldslandscape.com/~jzsetlan/about/what-we-do 15k minimum
 
 ## Do this
 * Set up a recurring calendar event in gmail for important house things.
@@ -134,7 +136,7 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * Stand alone microwave so that the range hood is actually useful instead of kind of crap
 * Water for a reverse osmosis unit or a plumbed coffee machine
 * Outdoor electrical for lights
-* Outdoor electrical for grill
+* Outdoor electrical for grill (lots of outdoor outlets)
 * Heat pump or whole home AC
 * Electric car charger
 * Light for the front of house
@@ -143,9 +145,10 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * Walk in closets
 * Large shower. Tub is kind of meh.
 * Pot light fixtures
-* Rockwool between rooms
-* Doubled up drywall?
+* Rockwool between rooms for sound reduction
+* Doubled up drywall for sound reduction?
 * Place for batteries over the winter
+* Multiple external spigots, 1 on each side of the house
 
 ## Projects
 
