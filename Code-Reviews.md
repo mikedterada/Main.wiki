@@ -1,12 +1,20 @@
 ## Code reviews
 
-The only real questions I ask myself:
+For the description:
+
+1. What is this
+1. Why are we doing this
+1. Link to the ticket
+1. Did you build, run, and run tests on the build locally
+
+For the code:
 
 1. Does it work
 1. Can I read it
 1. Can I maintain this
 
 (and maybe are there enough unit tests)
+
 
 ## Other
 
