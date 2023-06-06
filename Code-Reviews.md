@@ -4,6 +4,7 @@ For the description:
 
 1. What is this
 1. Why are we doing this
+1. If there are any hacks/shortcuts, briefly explain why it's okay
 1. Link to the ticket
 1. Did you build, run, and run tests on the build locally
 
