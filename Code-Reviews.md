@@ -12,6 +12,7 @@ For the code:
 1. Does it work
 1. Can I read it
 1. Can I maintain this
+1. Is this the right place for it
 
 (and maybe are there enough unit tests)
 
