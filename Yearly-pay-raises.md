@@ -13,7 +13,7 @@
 
 | Date | Type | Salary | Percent | Projected total comp for next year | Total Comp Actual | Rating | Actual Rating
 |-|-|-|-|-|-|-|-|
-|12/01/2023|Position Change for Individual|$190,190|10|~375071| ? | NA | NA
+|12/01/2023|Position Change for Individual|$190,190|10|~375071|?|NA|NA
 |04/01/2023|Focal Review|$172,900| 4 | ~229 | ? |Exceeds/Role Model| TT
 |04/01/2022|Focal Review|$166,200|13|~229k|204|Meets high bar/Role Model|HV2
 |04/01/2021|Focal Review|$147,000|2.2| ~205k | ~240k | Achieves| ?
