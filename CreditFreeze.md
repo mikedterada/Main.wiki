@@ -1,10 +1,5 @@
-Credit:
+## Credit
 
-https://www.experian.com/freeze/center.html
-https://www.transunion.com/credit-freeze
-https://www.equifax.com/personal/credit-report-services/credit-freeze/
-https://www.innovis.com/securityFreeze/index
-https://www.chexsystems.com/security-freeze/place-freeze
-Internet & Phone:
-
-https://nctue.com/consumers/
+1. https://www.experian.com/freeze/center.html
+1. https://www.transunion.com/credit-freeze
+1. https://www.equifax.com/personal/credit-report-services/credit-freeze/
