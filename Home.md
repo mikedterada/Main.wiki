@@ -58,3 +58,4 @@ Welcome! This is where I have my ramblings and store collected information.
 * [My yearly comp](https://github.com/mikedterada/Main/wiki/Yearly-pay-raises)
 * [Random](https://github.com/mikedterada/Main/wiki/Random)
 * [Things to do in Seattle](https://github.com/mikedterada/Main/wiki/Things-to-do-in-Seattle)
+* [Credit freeze](https://github.com/mikedterada/Main/wiki/CreditFreeze)
