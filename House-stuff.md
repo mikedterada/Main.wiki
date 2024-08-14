@@ -91,6 +91,10 @@ Had electrical charger installed. ~1400 for labor and install (charger not inclu
   * Bonus, put peoples birthdays/important holidays so you don't forget!
 * Don't hide a key under a rock or something, just have a [lockbox](https://smile.amazon.com/Kidde-AccessPoint-001166-Portable-Titanium/dp/B000CEMQLK) on a side door.
 
+## Roof
+
+Redmond roofing ~16k
+
 ## Gym
 
 https://github.com/mikedterada/Main/wiki/Home-Gym
