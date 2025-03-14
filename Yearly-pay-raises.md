@@ -56,11 +56,13 @@ Source: https://www.businessinsider.com/leaked-document-shows-how-amazon-manager
 
 ### Band penetrations 2025
 
-Essentially, 4 TTs in a row is 10% more pay, 2 TTs in a row is 10% less pay. Pay in general is lower unless you are a consistent top performer
+Essentially, 4 TTs in a row is 10% more pay, 1 or 2 TTs is 10% less pay. Pay in general is lower unless you are a consistent top performer
+
+Combined with only getting comp for 1 year and half of 2 years out, kind of a shit change since consistently getting TT is quite difficult.
 
 | Rating | Last Cycle rating | TCT % | Previous TCT % | Change |
 |-|-|-|-|-|
-|YoYoYoY TT | YoY TT      | 110% | 100% | 10% |
+|YoYoYoY TT | YoYoY TT    | 110% | 100% | 10% |
 |YoYoY TT   | YoY TT      | 105% | 100% | 5% |
 |YoY TT     | TT          | 100% | 90% | -10% | 
 | TT        | HV1/HV2/HV3 | 70% | 80% | -10% |
