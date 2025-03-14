@@ -28,7 +28,7 @@
 
 # Everything below here is from blind so possibly not accurate
 
-## Band Table
+## Band Table 
 
 (Seattle 2022/23)
 
@@ -53,6 +53,20 @@ Rating|1|2|3|4|5|6|7
 Source: https://www.businessinsider.com/leaked-document-shows-how-amazon-managers-decide-performance-and-pay-2022-7?op=1#-1
 
 ## Band Penetration Table
+
+### Band penetrations 2025
+
+| Rating | Last Cycle rating | TCT % | Previous TCT % | Change |
+|-|-|-|-|-|
+|YoYoYoY TT | YoY TT | 110% | 100% | 10% |
+|YoYoY TT | YoY TT | 100% | 100% | 0% |
+| TT | HV1/HV2/HV3 | 70% | 80% | -10% |
+| HV3 | TT/HV3 | 50% | 100% | -10% |
+|YoY TT | TT | 40% | 100% | -10% |
+|YoY TT | TT | 20% | 100% | -10% |
+|YoY TT | TT | 20% | 100% | -10% |
+
+### Band penetrations pre 2025
 
 | Rating | Band Penetration
 |-|-|
