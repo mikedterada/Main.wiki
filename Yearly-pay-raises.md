@@ -61,15 +61,15 @@ Essentially, 4 TTs in a row is 10% more pay, 2 TTs in a row is 10% less pay. Pay
 | Rating | Last Cycle rating | TCT % | Previous TCT % | Change |
 |-|-|-|-|-|
 |YoYoYoY TT | YoY TT | 110% | 100% | 10% |
-|YoYoY TT | YoY TT | 105% | 100% | 5% |
-|YoY TT | TT | 100% | 90% | 100% | -10% |
-| TT | HV1/HV2/HV3 | 70% | 80% | -10% |
-| YoY HV3 | HV3/TT | 50% | 50% | |
-| HV3 | TT | 40% | 50% | -10% | 
-| YoY HV2 | HV2/HV3/TT | 20% | 20% |  |
-| HV2 | TT | 10% | 20% | -10% |
-| HV1 | TT | Fuck you | 0% | |
-| LE | TT | Fuck you | 0% |  |
+|YoYoY TT   | YoY TT | 105% | 100% | 5% |
+|YoY TT     | TT | 100% | 90% | -10% | 
+| TT        | HV1/HV2/HV3 | 70% | 80% | -10% |
+| YoY HV3   | HV3/TT | 50% | 50% | |
+| HV3       | TT | 40% | 50% | -10% | 
+| YoY HV2   | HV2/HV3/TT | 20% | 20% |  |
+| HV2       | TT         | 10% | 20% | -10% |
+| HV1       | TT         | Fuck you | 0% | |
+| LE        | TT | Fuck you | 0% |  |
 
 ### Band penetrations pre 2025
 
