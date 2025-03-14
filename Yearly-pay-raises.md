@@ -56,7 +56,9 @@ Source: https://www.businessinsider.com/leaked-document-shows-how-amazon-manager
 
 ### Band penetrations 2025
 
-Essentially, 4 TTs in a row is 10% more pay, 1 or 2 TTs is 10% less pay. Pay in general is lower unless you are a consistent top performer
+Essentially, 4 TTs in a row is 10% more pay, 1 or 2 TTs is 10% less pay. Pay in general is lower unless you are a consistent top performer.
+
+If you get HV1 or LE and you stay, you're kind of dumb.
 
 Combined with only getting comp for 1 year and half of 2 years out, kind of a shit change since consistently getting TT is quite difficult.
 
@@ -67,11 +69,11 @@ Combined with only getting comp for 1 year and half of 2 years out, kind of a sh
 |YoY TT     | TT          | 100% | 90% | -10% | 
 | TT        | HV1/HV2/HV3 | 70% | 80% | -10% |
 | YoY HV3   | HV3/TT      | 50% | 50% | |
-| HV3       | TT          | 40% | 50% | -10% | 
+| HV3       | LE/HV1/HV2  | 40% | 50% | -10% | 
 | YoY HV2   | HV2/HV3/TT  | 20% | 20% | |
-| HV2       | TT          | 10% | 20% | -10% |
-| HV1       | TT          | Fuck you | 0% | |
-| LE        | TT          | Fuck you | 0% | |
+| HV2       | any         | 10% | 20% | -10% |
+| HV1       | any         | 0%  |  0% | |
+| LE        | any         | Fuck you | 0% | |
 
 ### Band penetrations pre 2025
 
