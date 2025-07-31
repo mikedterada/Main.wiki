@@ -13,6 +13,8 @@
 
 | Date | Type | Salary | Percent | Projected total comp for next year | Total Comp Actual | Rating | Actual Rating
 |-|-|-|-|-|-|-|-|
+|04/01/2025|Focal Review|$190,190| 4 | ~363 | ? |Meets/Solid Strength| HV1
+|04/01/2024|Focal Review|$190,190| 4 | ~402 | ? |Meets/Solid Strength| HV1
 |12/01/2023|Position Change for Individual (L6 Promo)|$190,190|10|~375k|NA|NA|NA
 |04/01/2023|Focal Review|$172,900| 4 | ~229 | ? |Exceeds/Role Model| TT
 |04/01/2022|Focal Review|$166,200|13|~229k|204|Meets high bar/Role Model|HV2
