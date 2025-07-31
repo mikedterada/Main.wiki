@@ -9,8 +9,6 @@
 
 ## Comp Table
 
-2023 promo comp and 2024 comp are going to be all screwed up by 2 month LOA which will shift when stocks vest.
-
 | Date | Type | Salary | Percent | Projected total comp for next year | Total Comp Actual | Rating | Actual Rating
 |-|-|-|-|-|-|-|-|
 |04/01/2025|Focal Review|$190,190| 4 | ~363 | ? |Meets/Solid Strength| HV1
