@@ -24,6 +24,6 @@ Add to credit cards as authorized user
 
 Get a cheap car loan and help them pay it to establish credit
 
-Get them an internship at a company that we create/own
+Create a company. Hire the kid as an employee so we can pay them and max out their roth ira and give them employment history.
 
 Get volunteer charity work in the philippines over summer
