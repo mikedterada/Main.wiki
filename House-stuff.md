@@ -99,6 +99,10 @@ Redmond roofing ~16k
 
 https://github.com/mikedterada/Main/wiki/Home-Gym
 
+## Appliances
+
+* TODO: See if Speed queen washer TR5 and dryer is good
+
 ## Best Buys
 
 1. Garage gym (mostly rogue stuff)
@@ -153,6 +157,8 @@ https://github.com/mikedterada/Main/wiki/Home-Gym
 * Doubled up drywall for sound reduction?
 * Place for batteries over the winter
 * Multiple external spigots, 1 on each side of the house
+* More insulation on exterior walls
+* Garage is finished, insulated, and heated
 
 ## Projects
 
